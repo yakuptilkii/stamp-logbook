@@ -10,9 +10,6 @@ workflows:
       app_store_connect: SLOT ASC
 
     environment:
-      ios_signing:
-        distribution_type: app_store
-        bundle_identifier: app.stamplogbook
       vars:
         BUNDLE_ID: "app.stamplogbook"
         XCODE_WORKSPACE: "ios/Runner.xcworkspace"
@@ -42,8 +39,13 @@ workflows:
           dart analyze
           flutter test --no-pub
 
-      - name: Set up code signing profiles on Xcode project
+      - name: Initialize keychain and fetch/create App Store signing files
         script: |
+          keychain initialize
+          app-store-connect fetch-signing-files "$BUNDLE_ID" \
+            --type IOS_APP_STORE \
+            --create
+          keychain add-certificates
           xcode-project use-profiles
 
       - name: Compute next iOS build number
