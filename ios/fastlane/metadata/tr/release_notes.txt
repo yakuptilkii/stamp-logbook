@@ -1,0 +1,5 @@
+STAMP v1.3.0 — İlk App Store Sürümü:
+• Başvuru Öncesi Defter Denetçisi (Pre-Audit): İstasyon çakışması, eğitim tarih aralığı ve eksik alanlar için 5 kurallı çevrimdışı kontrol.
+• Uçak Hafızası (Tail Memory): Follow-Up modülünde kuyruk tesciline göre kronolojik arıza ve saha notu geçmişi.
+• Tek Sayfalık A4 Deneyim Karnesi: Gizlilik korumalı 300 DPI PDF ve yüksek çözünürlüklü PNG kariyer özeti.
+• iPhone ve iPad için optimize edilmiş STAMP mühür ikonu, 46 ATA ilerleme analiz ekranı ve yerel .zip yedekleme.

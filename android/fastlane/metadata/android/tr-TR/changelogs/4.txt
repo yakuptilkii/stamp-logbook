@@ -1,0 +1,5 @@
+STAMP v1.3.0 Yenilikleri:
+• Başvuru Öncesi Defter Denetçisi (Pre-Audit): İstasyon çakışması, tarih aralığı ve eksik alanlar için 5 kurallı çevrimdışı kontrol.
+• Uçak Hafızası (Tail Memory): Follow-Up modülünde kuyruk tesciline göre kronolojik arıza ve saha notu geçmişi.
+• Tek Sayfalık A4 Deneyim Karnesi: Gizlilik korumalı PDF ve yüksek çözünürlüklü PNG kariyer özeti.
+• Yenilenen STAMP mühür ikonu, İlerleme sekmesi arayüz iyileştirmeleri ve performans güncellemeleri.

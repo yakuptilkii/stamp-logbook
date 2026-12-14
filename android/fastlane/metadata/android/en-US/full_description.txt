@@ -1,0 +1,30 @@
+STAMP - LOGBOOK TRACKER is an offline-first digital aircraft maintenance logbook, personal troubleshooting tail memory, and career experience ledger built specifically for Part-66 B1 and B2 Licensed Aircraft Maintenance Engineers (AMEs) and trainees.
+
+Log maintenance tasks on the ramp, in the hangar, or at outstations in under 30 seconds—100% offline—then audit your logbook before submission and export clean, authority-aligned spreadsheets and summaries.
+
+KEY MODULES & FEATURES
+
+1. LOGBOOK — PART-66 PRACTICAL LOGBOOK (B1.1 / B1.2 / B2)
+• 46 ATA Chapters & 441 Catalog Tasks: Structured B1 & B2 practical maintenance catalog with full support for Additional Tasks.
+• Sub-30-Second Field Logging: 1-tap Saved Quick Picks for aircraft registration, aircraft type, station, and supervisor, plus diacritic-insensitive search and duplicate/similar task detection.
+• AI Task Card & Multi-Item ATL Scanner: Extract registration, fleet type, ATA chapter, date, and action from technical log (ATL) or task card photos while automatically filtering out NIL items.
+• Offline Pre-Audit Inspector: Scans your logbook across 5 rule categories—out-of-window training dates, same-day station conflicts (e.g., IST vs. SAW), duplicate work order references, cover profile gaps, and missing required fields.
+• Dual-Mode Official Excel (.xlsx) Export: Export either the complete templated logbook (Cover + Additional Tasks) or a 17-column completed-tasks ledger.
+
+2. FOLLOW-UP — TAIL MEMORY & SHIFT TROUBLESHOOTING
+• Tail Memory: Tap any aircraft registration (e.g., TC-JNA) to view a chronological stream of past fault symptoms, applied fixes, and quick shift notes for that tail.
+• 3-Field Quick Notes & Structured Fault Cards: Capture mid-shift notes in seconds or log FIM codes, P/Ns, photos, and Open / Monitoring / Resolved states.
+• < 200 ms Smart Search & 5 Grouping Modes: Hyphen- and diacritic-insensitive search across 1,000+ notes, grouped by ATA Chapter, Aircraft Type, Status, Date, or Tag.
+• Local Shift Reminders & Privacy Masking: Offline follow-up alerts ("Snooze 3 Days") and 1-tap registration masking (TC-***) on PDF and Excel reports.
+
+3. EXPERIENCE — CAREER LEDGER & ONE-PAGE A4 SCORECARD
+• Instant Bridge & Smart Excel Importer: Automatically syncs Logbook entries without duplicates and imports legacy spreadsheets using a multi-format date parser and smart catalog matcher.
+• One-Page A4 Career Scorecard (PDF / PNG): Generate a clean, 300 DPI single-page career summary featuring headline KPIs, fleet breakdown, and Top 5 ATA charts—with work order references and supervisor names strictly omitted for privacy.
+
+PRIVACY & ON-DEVICE DATA OWNERSHIP
+• No Mandatory Account or Cloud Lock-In: Your maintenance logs, notes, and auto-compressed (< 600 KB) evidence photos stay strictly on your device in a local SQLite database.
+• Full .ZIP Vault Backup: Export and restore your entire database and photo archive anytime in a single .zip package.
+
+Support: destek@stamplogbook.app
+Web: https://stamplogbook.app
+Privacy Policy: https://stamplogbook.app/gizlilik

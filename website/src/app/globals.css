@@ -1,0 +1,60 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root {
+  --bg-main: #f8fafc;
+  --bg-surface: #ffffff;
+  --bg-elevated: #f1f5f9;
+  --bg-muted: #e2e8f0;
+  --border-subtle: #e2e8f0;
+  --border-strong: #cbd5e1;
+  --text-primary: #0f172a;
+  --text-secondary: #475569;
+  --text-muted: #64748b;
+  --accent-blue: #0284c7;
+  --accent-sky: #0369a1;
+  --active-green: #10b981;
+  --warn-amber: #f59e0b;
+  --nav-glass: rgba(248, 250, 252, 0.84);
+}
+
+.dark {
+  --bg-main: #0b1120;
+  --bg-surface: #111827;
+  --bg-elevated: #1e293b;
+  --bg-muted: #0f172a;
+  --border-subtle: #1e293b;
+  --border-strong: #334155;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --text-muted: #64748b;
+  --accent-blue: #2563eb;
+  --accent-sky: #38bdf8;
+  --active-green: #10b981;
+  --warn-amber: #f59e0b;
+  --nav-glass: rgba(11, 17, 32, 0.84);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, SFMono-Regular, Menlo, monospace;
+}
+
+.hangar-grid-bg {
+  background-image: radial-gradient(
+    circle at 1px 1px,
+    rgba(56, 189, 248, 0.1) 1px,
+    transparent 0
+  );
+  background-size: 28px 28px;
+}

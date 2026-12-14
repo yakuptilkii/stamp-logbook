@@ -1,0 +1,5 @@
+STAMP v1.3.0 — Initial App Store Release:
+• Pre-Audit Inspector: 5-rule offline verification for training date windows, same-day station conflicts, duplicate references, and missing fields.
+• Tail Memory: Chronological aircraft registration history across Follow-Up notes and fault records.
+• One-Page A4 Career Scorecard: Privacy-safe 300 DPI PDF & PNG career summary export.
+• Built natively for iPhone and iPad with Apple Files/Share Sheet integration and full .zip local backup.

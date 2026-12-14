@@ -1,0 +1,153 @@
+{
+  "kod": "B2",
+  "surum": 0,
+  "ad": "B2 OJT Record Form",
+  "aciklama": "Avionik B2 Deneyim / OJT Kayıt Defteri (Test Kataloğu v0)",
+  "aktif_mi": false,
+  "chapters": [
+    {
+      "id": "b2_ch_05",
+      "catalog": "B2",
+      "ata_no": "05",
+      "ad": "Time limits/Maintenance checks",
+      "sira": 1
+    },
+    {
+      "id": "b2_ch_22",
+      "catalog": "B2",
+      "ata_no": "22",
+      "ad": "Auto Flight",
+      "sira": 2
+    },
+    {
+      "id": "b2_ch_23",
+      "catalog": "B2",
+      "ata_no": "23",
+      "ad": "Communications",
+      "sira": 3
+    },
+    {
+      "id": "b2_ch_24",
+      "catalog": "B2",
+      "ata_no": "24",
+      "ad": "Electrical Power",
+      "sira": 4
+    },
+    {
+      "id": "b2_ch_31",
+      "catalog": "B2",
+      "ata_no": "31",
+      "ad": "Indicating/Recording Systems",
+      "sira": 5
+    },
+    {
+      "id": "b2_ch_34",
+      "catalog": "B2",
+      "ata_no": "34",
+      "ad": "Navigation",
+      "sira": 6
+    }
+  ],
+  "tasks": [
+    {
+      "id": "b2_05_01",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_05",
+      "no": 1,
+      "aciklama": "Perform preflight/daily check",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_preflight_daily_check",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b2_22_01",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_22",
+      "no": 1,
+      "aciklama": "Check flight management systems",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_check_flight_management_systems",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b2_22_02",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_22",
+      "no": 2,
+      "aciklama": "Perform BITE test of auto flight system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_perform_bite_test_of_auto_flight_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b2_23_01",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_23",
+      "no": 1,
+      "aciklama": "Replace HF/VHF com unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_replace_hf_vhf_com_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b2_24_01",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_24",
+      "no": 1,
+      "aciklama": "Assist in: Charge Ni-Cad battery",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_assist_in_charge_ni_cad_battery",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b2_31_01",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_31",
+      "no": 1,
+      "aciklama": "Replace flight data recorder",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_replace_flight_data_recorder",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b2_31_02",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_31",
+      "no": 2,
+      "aciklama": "Bite test of the ECAM/EICAS",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_bite_test_of_the_ecam_eicas",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b2_34_01",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_34",
+      "no": 1,
+      "aciklama": "Check navigation instruments in the flight compartment",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_34_check_navigation_instruments_in_the_flight_compartment",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b2_34_02",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_34",
+      "no": 2,
+      "aciklama": "Align IRS system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_align_irs_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b2_34_03",
+      "catalog": "B2",
+      "chapter_id": "b2_ch_34",
+      "no": 3,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    }
+  ]
+}

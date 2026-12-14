@@ -1,0 +1,4743 @@
+{
+  "kod": "B1",
+  "surum": 1,
+  "ad": "B1.1 OJT Record Form",
+  "aciklama": "Uçak Bakım Teknisyeni B1 Deneyim / OJT Kayıt Defteri (46 Chapter · 441 İş)",
+  "aktif_mi": true,
+  "chapters": [
+    {
+      "id": "b1_ch_05",
+      "catalog": "B1",
+      "ata_no": "05",
+      "ad": "Time limits/Maintenance checks",
+      "sira": 1
+    },
+    {
+      "id": "b1_ch_06",
+      "catalog": "B1",
+      "ata_no": "06",
+      "ad": "Dimensions/Areas",
+      "sira": 2
+    },
+    {
+      "id": "b1_ch_07",
+      "catalog": "B1",
+      "ata_no": "07",
+      "ad": "Lifting and Shoring",
+      "sira": 3
+    },
+    {
+      "id": "b1_ch_08",
+      "catalog": "B1",
+      "ata_no": "08",
+      "ad": "Levelling/Weighing",
+      "sira": 4
+    },
+    {
+      "id": "b1_ch_09",
+      "catalog": "B1",
+      "ata_no": "09",
+      "ad": "Towing and Taxiing",
+      "sira": 5
+    },
+    {
+      "id": "b1_ch_10",
+      "catalog": "B1",
+      "ata_no": "10",
+      "ad": "Parking and Mooring",
+      "sira": 6
+    },
+    {
+      "id": "b1_ch_11",
+      "catalog": "B1",
+      "ata_no": "11",
+      "ad": "Placards and Markings",
+      "sira": 7
+    },
+    {
+      "id": "b1_ch_12",
+      "catalog": "B1",
+      "ata_no": "12",
+      "ad": "Servicing",
+      "sira": 8
+    },
+    {
+      "id": "b1_ch_20",
+      "catalog": "B1",
+      "ata_no": "20",
+      "ad": "Standard Practices",
+      "sira": 9
+    },
+    {
+      "id": "b1_ch_21",
+      "catalog": "B1",
+      "ata_no": "21",
+      "ad": "Air Conditioning",
+      "sira": 10
+    },
+    {
+      "id": "b1_ch_22",
+      "catalog": "B1",
+      "ata_no": "22",
+      "ad": "Auto Flight",
+      "sira": 11
+    },
+    {
+      "id": "b1_ch_23",
+      "catalog": "B1",
+      "ata_no": "23",
+      "ad": "Communications",
+      "sira": 12
+    },
+    {
+      "id": "b1_ch_24",
+      "catalog": "B1",
+      "ata_no": "24",
+      "ad": "Electrical Power",
+      "sira": 13
+    },
+    {
+      "id": "b1_ch_25",
+      "catalog": "B1",
+      "ata_no": "25",
+      "ad": "Equipment/Furnishings",
+      "sira": 14
+    },
+    {
+      "id": "b1_ch_26",
+      "catalog": "B1",
+      "ata_no": "26",
+      "ad": "Fire Protection",
+      "sira": 15
+    },
+    {
+      "id": "b1_ch_27",
+      "catalog": "B1",
+      "ata_no": "27",
+      "ad": "Flight Controls",
+      "sira": 16
+    },
+    {
+      "id": "b1_ch_28",
+      "catalog": "B1",
+      "ata_no": "28",
+      "ad": "Fuel",
+      "sira": 17
+    },
+    {
+      "id": "b1_ch_29",
+      "catalog": "B1",
+      "ata_no": "29",
+      "ad": "Hydraulics",
+      "sira": 18
+    },
+    {
+      "id": "b1_ch_30",
+      "catalog": "B1",
+      "ata_no": "30",
+      "ad": "Ice and Rain Protection",
+      "sira": 19
+    },
+    {
+      "id": "b1_ch_31",
+      "catalog": "B1",
+      "ata_no": "31",
+      "ad": "Indicating/Recording Systems",
+      "sira": 20
+    },
+    {
+      "id": "b1_ch_32",
+      "catalog": "B1",
+      "ata_no": "32",
+      "ad": "Landing Gear",
+      "sira": 21
+    },
+    {
+      "id": "b1_ch_33",
+      "catalog": "B1",
+      "ata_no": "33",
+      "ad": "Lights",
+      "sira": 22
+    },
+    {
+      "id": "b1_ch_34",
+      "catalog": "B1",
+      "ata_no": "34",
+      "ad": "Navigation",
+      "sira": 23
+    },
+    {
+      "id": "b1_ch_35",
+      "catalog": "B1",
+      "ata_no": "35",
+      "ad": "Oxygen",
+      "sira": 24
+    },
+    {
+      "id": "b1_ch_36",
+      "catalog": "B1",
+      "ata_no": "36",
+      "ad": "Pneumatic Systems",
+      "sira": 25
+    },
+    {
+      "id": "b1_ch_38",
+      "catalog": "B1",
+      "ata_no": "38",
+      "ad": "Water/Waste",
+      "sira": 26
+    },
+    {
+      "id": "b1_ch_45",
+      "catalog": "B1",
+      "ata_no": "45",
+      "ad": "Central Maintenance System",
+      "sira": 27
+    },
+    {
+      "id": "b1_ch_49",
+      "catalog": "B1",
+      "ata_no": "49",
+      "ad": "APU",
+      "sira": 28
+    },
+    {
+      "id": "b1_ch_51",
+      "catalog": "B1",
+      "ata_no": "51",
+      "ad": "Structures",
+      "sira": 29
+    },
+    {
+      "id": "b1_ch_52",
+      "catalog": "B1",
+      "ata_no": "52",
+      "ad": "Doors",
+      "sira": 30
+    },
+    {
+      "id": "b1_ch_53",
+      "catalog": "B1",
+      "ata_no": "53",
+      "ad": "Fuselage",
+      "sira": 31
+    },
+    {
+      "id": "b1_ch_54",
+      "catalog": "B1",
+      "ata_no": "54",
+      "ad": "Nacelles/Pylons",
+      "sira": 32
+    },
+    {
+      "id": "b1_ch_55",
+      "catalog": "B1",
+      "ata_no": "55",
+      "ad": "Stabilizer",
+      "sira": 33
+    },
+    {
+      "id": "b1_ch_56",
+      "catalog": "B1",
+      "ata_no": "56",
+      "ad": "Windows",
+      "sira": 34
+    },
+    {
+      "id": "b1_ch_57",
+      "catalog": "B1",
+      "ata_no": "57",
+      "ad": "Wings",
+      "sira": 35
+    },
+    {
+      "id": "b1_ch_71",
+      "catalog": "B1",
+      "ata_no": "71",
+      "ad": "Power Plant",
+      "sira": 36
+    },
+    {
+      "id": "b1_ch_72",
+      "catalog": "B1",
+      "ata_no": "72",
+      "ad": "Engine Turbine",
+      "sira": 37
+    },
+    {
+      "id": "b1_ch_73",
+      "catalog": "B1",
+      "ata_no": "73",
+      "ad": "Fuel and Control",
+      "sira": 38
+    },
+    {
+      "id": "b1_ch_74",
+      "catalog": "B1",
+      "ata_no": "74",
+      "ad": "Ignition Systems",
+      "sira": 39
+    },
+    {
+      "id": "b1_ch_75",
+      "catalog": "B1",
+      "ata_no": "75",
+      "ad": "Air",
+      "sira": 40
+    },
+    {
+      "id": "b1_ch_76",
+      "catalog": "B1",
+      "ata_no": "76",
+      "ad": "Engine Controls",
+      "sira": 41
+    },
+    {
+      "id": "b1_ch_77",
+      "catalog": "B1",
+      "ata_no": "77",
+      "ad": "Engine Indicating",
+      "sira": 42
+    },
+    {
+      "id": "b1_ch_78",
+      "catalog": "B1",
+      "ata_no": "78",
+      "ad": "Exhaust",
+      "sira": 43
+    },
+    {
+      "id": "b1_ch_79",
+      "catalog": "B1",
+      "ata_no": "79",
+      "ad": "Oil",
+      "sira": 44
+    },
+    {
+      "id": "b1_ch_80",
+      "catalog": "B1",
+      "ata_no": "80",
+      "ad": "Starting",
+      "sira": 45
+    },
+    {
+      "id": "b1_ch_83",
+      "catalog": "B1",
+      "ata_no": "83",
+      "ad": "Accessory Gear Boxes",
+      "sira": 46
+    }
+  ],
+  "tasks": [
+    {
+      "id": "b1_05_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 1,
+      "aciklama": "Perform preflight/daily check",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_preflight_daily_check",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 2,
+      "aciklama": "Perform weekly/service check",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_weekly_service_check",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_05_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 3,
+      "aciklama": "Perform A check inspection items",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_a_check_inspection_items",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 4,
+      "aciklama": "Check aircraft against equipment list",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_check_aircraft_against_equipment_list",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 5,
+      "aciklama": "Perform inspection after heavy landing",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_inspection_after_heavy_landing",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 6,
+      "aciklama": "Perform inspection after lightning strike",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_inspection_after_lightning_strike",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 7,
+      "aciklama": "Perform inspection after flight through heavy turbulence",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_05_perform_inspection_after_flight_through_heavy_turbulence",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 8,
+      "aciklama": "Perform inspection after bird strike / FOD event",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_05_perform_inspection_after_bird_strike_fod_event",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_05_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_05",
+      "no": 9,
+      "aciklama": "Review aircraft maintenance logbook and deferred defect records",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_05_review_aircraft_maintenance_logbook_and_deferred_defect_records",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_06_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_06",
+      "no": 1,
+      "aciklama": "Locate component(s) by zone/station number",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_06_locate_component_s_by_zone_station_number",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_06_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_06",
+      "no": 2,
+      "aciklama": "Perform symmetry check",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_06_perform_symmetry_check",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_07_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_07",
+      "no": 1,
+      "aciklama": "Assist in: Jack aircraft main or nose wheel",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_07_assist_in_jack_aircraft_main_or_nose_wheel",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_07_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_07",
+      "no": 2,
+      "aciklama": "Assist in: Jack complete aircraft",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_07_assist_in_jack_complete_aircraft",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_07_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_07",
+      "no": 3,
+      "aciklama": "Shore aircraft for structural maintenance",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_07_shore_aircraft_for_structural_maintenance",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_08_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_08",
+      "no": 1,
+      "aciklama": "Manage leveling of aircraft",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_08_manage_leveling_of_aircraft",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_08_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_08",
+      "no": 2,
+      "aciklama": "Assist in weighing of aircraft",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_08_assist_in_weighing_of_aircraft",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_08_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_08",
+      "no": 3,
+      "aciklama": "Prepare aircraft weight and balance equipment report",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_08_prepare_aircraft_weight_and_balance_equipment_report",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_09_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_09",
+      "no": 1,
+      "aciklama": "Prepare for aircraft towing",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_09_prepare_for_aircraft_towing",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_09_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_09",
+      "no": 2,
+      "aciklama": "Be part of aircraft towing team (on ground)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_09_be_part_of_aircraft_towing_team_on_ground",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_09_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_09",
+      "no": 3,
+      "aciklama": "Inspect nose gear tow fitting and shear pin after towing",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_09_inspect_nose_gear_tow_fitting_and_shear_pin_after_towing",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_10_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_10",
+      "no": 1,
+      "aciklama": "Park, secure and cover aircraft",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_10_park_secure_and_cover_aircraft",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_10_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_10",
+      "no": 2,
+      "aciklama": "Secure engine rotor blades",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_10_secure_engine_rotor_blades",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_10_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_10",
+      "no": 3,
+      "aciklama": "Prepare aircraft for short/long term storage",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_10_prepare_aircraft_for_short_long_term_storage",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_11_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_11",
+      "no": 1,
+      "aciklama": "Check aircraft for correct placards",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_11_check_aircraft_for_correct_placards",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_11_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_11",
+      "no": 2,
+      "aciklama": "Check aircraft for correct markings",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_11_check_aircraft_for_correct_markings",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_12_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 1,
+      "aciklama": "Refuel aircraft (pressure)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_refuel_aircraft_pressure",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_12_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 2,
+      "aciklama": "Refuel aircraft (gravity)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_refuel_aircraft_gravity",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_12_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 3,
+      "aciklama": "Defuel aircraft",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_defuel_aircraft",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_12_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 4,
+      "aciklama": "Check/adjust tire pressures",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_check_adjust_tire_pressures",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_12_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 5,
+      "aciklama": "Check/replenish hydraulic fluid level",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_check_replenish_hydraulic_fluid_level",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_12_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 6,
+      "aciklama": "Check/replenish engine oil level",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_check_replenish_engine_oil_level",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_12_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 7,
+      "aciklama": "Check/replenish APU oil level",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_check_replenish_apu_oil_level",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_12_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 8,
+      "aciklama": "Check/replenish IDG oil level",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_check_replenish_idg_oil_level",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_12_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 9,
+      "aciklama": "Check/service landing gear shock strut (oil/nitrogen)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_12_check_service_landing_gear_shock_strut_oil_nitrogen",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_12_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 10,
+      "aciklama": "Lubricate aircraft components i.a.w. maintenance schedule",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_12_lubricate_aircraft_components_i_a_w_maintenance_schedule",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_12_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 11,
+      "aciklama": "Service potable water and lavatory waste systems",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_service_potable_water_and_lavatory_waste_systems",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_12_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_12",
+      "no": 12,
+      "aciklama": "Replenish crew/portable oxygen system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_12_replenish_crew_portable_oxygen_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 1,
+      "aciklama": "Check bonding",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_20_check_bonding",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 2,
+      "aciklama": "Repair faulty wiring",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_20_repair_faulty_wiring",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 3,
+      "aciklama": "Perform wire crimping, splicing and connector pin replacement",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_20_perform_wire_crimping_splicing_and_connector_pin_replacement",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_20_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 4,
+      "aciklama": "Apply torque loading and safety wire/cotter pin locking",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_20_apply_torque_loading_and_safety_wire_cotter_pin_locking",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 5,
+      "aciklama": "Inspect flexible hoses and rigid tubing installations",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_20_inspect_flexible_hoses_and_rigid_tubing_installations",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_20_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 6,
+      "aciklama": "Perform torque wrench calibration check and selection",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_20_perform_torque_wrench_calibration_check_and_selection",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 7,
+      "aciklama": "Perform sealant application on access panel / structure",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_20_perform_sealant_application_on_access_panel_structure",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 8,
+      "aciklama": "Perform non-destructive dye penetrant inspection",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_20_perform_non_destructive_dye_penetrant_inspection",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_20_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_20",
+      "no": 9,
+      "aciklama": "Perform borescope inspection setup and standard check",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_20_perform_borescope_inspection_setup_and_standard_check",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_21_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 1,
+      "aciklama": "Check operation of air conditioning system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_check_operation_of_air_conditioning_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_21_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 2,
+      "aciklama": "Replace flow control valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_flow_control_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 3,
+      "aciklama": "Replace air conditioning pack component / ACM",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_air_conditioning_pack_component_acm",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 4,
+      "aciklama": "Replace pack temperature sensor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_pack_temperature_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 5,
+      "aciklama": "Replace cabin pressure controller",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_cabin_pressure_controller",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 6,
+      "aciklama": "Replace outflow valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_outflow_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 7,
+      "aciklama": "Replace safety relief / negative relief valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_safety_relief_negative_relief_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 8,
+      "aciklama": "Perform operational test of cabin pressurization system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_21_perform_operational_test_of_cabin_pressurization_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_21_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 9,
+      "aciklama": "Check operation of avionics ventilation system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_check_operation_of_avionics_ventilation_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_21_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 10,
+      "aciklama": "Replace avionics cooling blower/extract fan",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_avionics_cooling_blower_extract_fan",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 11,
+      "aciklama": "Clean/replace avionics ventilation air filter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_clean_replace_avionics_ventilation_air_filter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 12,
+      "aciklama": "Replace recirculation fan",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_recirculation_fan",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 13,
+      "aciklama": "Replace recirculation air filter / HEPA filter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_recirculation_air_filter_hepa_filter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 14,
+      "aciklama": "Replace trim air pressure regulating valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_trim_air_pressure_regulating_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 15,
+      "aciklama": "Replace zone temperature controller",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_zone_temperature_controller",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 16,
+      "aciklama": "Replace ram air inlet/outlet actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_replace_ram_air_inlet_outlet_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_21_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 17,
+      "aciklama": "Check cargo compartment heating and ventilation system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_21_check_cargo_compartment_heating_and_ventilation_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_21_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_21",
+      "no": 18,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_21_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_22_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_22",
+      "no": 1,
+      "aciklama": "Check flight management systems",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_check_flight_management_systems",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_22_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_22",
+      "no": 2,
+      "aciklama": "Install hydraulically servos",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_install_hydraulically_servos",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_22_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_22",
+      "no": 3,
+      "aciklama": "Replace flight control computer / autopilot actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_replace_flight_control_computer_autopilot_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_22_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_22",
+      "no": 4,
+      "aciklama": "Perform BITE test of auto flight system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_perform_bite_test_of_auto_flight_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_22_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_22",
+      "no": 5,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_22_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_23_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 1,
+      "aciklama": "Replace HF/VHF com unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_replace_hf_vhf_com_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_23_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 2,
+      "aciklama": "Check ELT for compliance with regulations",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_check_elt_for_compliance_with_regulations",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_23_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 3,
+      "aciklama": "Replace VHF/HF antenna",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_replace_vhf_hf_antenna",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_23_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 4,
+      "aciklama": "Replace audio control panel (ACP)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_replace_audio_control_panel_acp",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_23_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 5,
+      "aciklama": "Replace passenger address (PA) amplifier",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_replace_passenger_address_pa_amplifier",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_23_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 6,
+      "aciklama": "Replace cockpit voice recorder (CVR)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_replace_cockpit_voice_recorder_cvr",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_23_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 7,
+      "aciklama": "Perform operational test of CVR and underwater locator beacon",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_23_perform_operational_test_of_cvr_and_underwater_locator_beacon",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_23_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 8,
+      "aciklama": "Perform operational test of interphone and PA systems",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_23_perform_operational_test_of_interphone_and_pa_systems",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_23_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_23",
+      "no": 9,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_23_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_24_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 1,
+      "aciklama": "Assist in: Charge Ni-Cad battery",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_assist_in_charge_ni_cad_battery",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_24_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 2,
+      "aciklama": "Replace IDG/CSD filter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_idg_csd_filter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 3,
+      "aciklama": "Remove/install main or APU battery",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_remove_install_main_or_apu_battery",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 4,
+      "aciklama": "Check battery compartment and vent system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_check_battery_compartment_and_vent_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_24_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 5,
+      "aciklama": "Remove/install Integrated Drive Generator (IDG)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_remove_install_integrated_drive_generator_idg",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 6,
+      "aciklama": "Remove/install APU starter-generator / AC generator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_remove_install_apu_starter_generator_ac_generator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 7,
+      "aciklama": "Replace Generator Control Unit (GCU)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_generator_control_unit_gcu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 8,
+      "aciklama": "Replace Bus Power Control Unit (BPCU)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_bus_power_control_unit_bpcu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 9,
+      "aciklama": "Replace Transformer Rectifier Unit (TRU)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_transformer_rectifier_unit_tru",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 10,
+      "aciklama": "Replace static inverter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_static_inverter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 11,
+      "aciklama": "Replace main AC/DC power contactor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_main_ac_dc_power_contactor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 12,
+      "aciklama": "Replace External Power Contactor (EPC)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_external_power_contactor_epc",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 13,
+      "aciklama": "Inspect external power receptacle and pins",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_inspect_external_power_receptacle_and_pins",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_24_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 14,
+      "aciklama": "Check operation of emergency generator / RAT electrical system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_24_check_operation_of_emergency_generator_rat_electrical_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_24_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 15,
+      "aciklama": "Check AC and DC load distribution and bus switching",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_check_ac_and_dc_load_distribution_and_bus_switching",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_24_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 16,
+      "aciklama": "Perform BITE test of electrical power generation system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_24_perform_bite_test_of_electrical_power_generation_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_24_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 17,
+      "aciklama": "Check circuit breakers and thermal switches",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_check_circuit_breakers_and_thermal_switches",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_24_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 18,
+      "aciklama": "Replace galley power control relay",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_replace_galley_power_control_relay",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_24_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 19,
+      "aciklama": "Check bonding and grounding straps on electrical racks",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_24_check_bonding_and_grounding_straps_on_electrical_racks",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_24_20",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 20,
+      "aciklama": "Service IDG oil level and check differential pressure indicator",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_24_service_idg_oil_level_and_check_differential_pressure_indicator",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_24_21",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_24",
+      "no": 21,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_24_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_25_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 1,
+      "aciklama": "Replace crew seats",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_replace_crew_seats",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 2,
+      "aciklama": "Check escape slide pressure",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_check_escape_slide_pressure",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 3,
+      "aciklama": "Inspect pilot/co-pilot seat harness and inertia reel",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_inspect_pilot_co_pilot_seat_harness_and_inertia_reel",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 4,
+      "aciklama": "Remove/install passenger seat assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_remove_install_passenger_seat_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 5,
+      "aciklama": "Replace passenger seat actuator/recline mechanism",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_replace_passenger_seat_actuator_recline_mechanism",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 6,
+      "aciklama": "Replace cabin attendant seat",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_replace_cabin_attendant_seat",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 7,
+      "aciklama": "Remove/install escape slide/raft assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_remove_install_escape_slide_raft_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 8,
+      "aciklama": "Inspect emergency equipment in cockpit and cabin",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_inspect_emergency_equipment_in_cockpit_and_cabin",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 9,
+      "aciklama": "Check portable fire extinguishers, megaphones and PBE",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_25_check_portable_fire_extinguishers_megaphones_and_pbe",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 10,
+      "aciklama": "Check life vests and survival kits for expiry and condition",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_25_check_life_vests_and_survival_kits_for_expiry_and_condition",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 11,
+      "aciklama": "Inspect galley structure, latches and water/electrical connections",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_25_inspect_galley_structure_latches_and_water_electrical_connections",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 12,
+      "aciklama": "Replace galley oven / coffee maker unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_replace_galley_oven_coffee_maker_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 13,
+      "aciklama": "Inspect lavatory compartment furnishings and mirror/shroud",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_25_inspect_lavatory_compartment_furnishings_and_mirror_shroud",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 14,
+      "aciklama": "Remove/install overhead stowage bin assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_remove_install_overhead_stowage_bin_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 15,
+      "aciklama": "Remove/install cabin sidewall or ceiling panel",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_remove_install_cabin_sidewall_or_ceiling_panel",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 16,
+      "aciklama": "Inspect cabin floor panels and seat tracks",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_inspect_cabin_floor_panels_and_seat_tracks",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 17,
+      "aciklama": "Check cargo compartment net, straps and restraint system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_25_check_cargo_compartment_net_straps_and_restraint_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 18,
+      "aciklama": "Inspect cargo loading system rollers, ball mats and locks",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_25_inspect_cargo_loading_system_rollers_ball_mats_and_locks",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 19,
+      "aciklama": "Replace cargo power drive unit (PDU)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_replace_cargo_power_drive_unit_pdu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_25_20",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 20,
+      "aciklama": "Perform operational test of cargo loading system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_perform_operational_test_of_cargo_loading_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_25_21",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 21,
+      "aciklama": "Check first aid kit and emergency medical kit seals",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_check_first_aid_kit_and_emergency_medical_kit_seals",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_25_22",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_25",
+      "no": 22,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_25_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_26_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 1,
+      "aciklama": "Check engine fire bottle contents",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_26_check_engine_fire_bottle_contents",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_26_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 2,
+      "aciklama": "Replace fire bottle squib",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_26_replace_fire_bottle_squib",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_26_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 3,
+      "aciklama": "Remove/install engine or APU fire extinguisher bottle",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_26_remove_install_engine_or_apu_fire_extinguisher_bottle",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_26_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 4,
+      "aciklama": "Inspect engine/APU fire detection loops",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_26_inspect_engine_apu_fire_detection_loops",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_26_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 5,
+      "aciklama": "Perform operational test of engine and APU fire warning system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_26_perform_operational_test_of_engine_and_apu_fire_warning_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_26_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 6,
+      "aciklama": "Perform operational test of cargo smoke detection system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_26_perform_operational_test_of_cargo_smoke_detection_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_26_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 7,
+      "aciklama": "Check lavatory smoke detector and waste bin extinguisher",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_26_check_lavatory_smoke_detector_and_waste_bin_extinguisher",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_26_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_26",
+      "no": 8,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_26_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_27_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 1,
+      "aciklama": "Perform flaps & slats operation",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_perform_flaps_slats_operation",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_27_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 2,
+      "aciklama": "Functionally test the primary flight controls",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_functionally_test_the_primary_flight_controls",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_27_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 3,
+      "aciklama": "Inspect aileron assembly and hinge bearings",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_inspect_aileron_assembly_and_hinge_bearings",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 4,
+      "aciklama": "Remove/install aileron servo control / actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_remove_install_aileron_servo_control_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_27_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 5,
+      "aciklama": "Inspect elevator assembly and attachments",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_inspect_elevator_assembly_and_attachments",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 6,
+      "aciklama": "Remove/install elevator servo control / actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_remove_install_elevator_servo_control_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_27_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 7,
+      "aciklama": "Inspect rudder assembly and travel limiters",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_inspect_rudder_assembly_and_travel_limiters",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 8,
+      "aciklama": "Remove/install rudder actuator / PCU",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_remove_install_rudder_actuator_pcu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_27_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 9,
+      "aciklama": "Inspect spoiler/speedbrake panels and actuators",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_inspect_spoiler_speedbrake_panels_and_actuators",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 10,
+      "aciklama": "Remove/install spoiler servo actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_remove_install_spoiler_servo_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_27_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 11,
+      "aciklama": "Inspect THS (Trimmable Horizontal Stabilizer) jackscrew and nut",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_27_inspect_ths_trimmable_horizontal_stabilizer_jackscrew_and_nut",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 12,
+      "aciklama": "Lubricate THS actuator and flight control hinges",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_lubricate_ths_actuator_and_flight_control_hinges",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_27_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 13,
+      "aciklama": "Inspect flap track, carriages and drive mechanism",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_inspect_flap_track_carriages_and_drive_mechanism",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 14,
+      "aciklama": "Inspect slat tracks, rollers and drive actuators",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_inspect_slat_tracks_rollers_and_drive_actuators",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 15,
+      "aciklama": "Remove/install Flap/Slat Control Computer (SFCC/FSEU)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_27_remove_install_flap_slat_control_computer_sfcc_fseu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_27_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 16,
+      "aciklama": "Check flight control cables, pulleys and tension",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_check_flight_control_cables_pulleys_and_tension",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 17,
+      "aciklama": "Perform rigging check on flight control surface",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_perform_rigging_check_on_flight_control_surface",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_27_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 18,
+      "aciklama": "Perform BITE test of flight control computers",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_perform_bite_test_of_flight_control_computers",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_27_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_27",
+      "no": 19,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_27_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_28_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 1,
+      "aciklama": "Inspect the tank venting system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_inspect_the_tank_venting_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_28_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 2,
+      "aciklama": "Drain water from the tank",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_drain_water_from_the_tank",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_28_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 3,
+      "aciklama": "Perform fuel tank entry safety precautions and ventilation",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_28_perform_fuel_tank_entry_safety_precautions_and_ventilation",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_28_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 4,
+      "aciklama": "Inspect fuel tank internal structure and sealant condition",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_28_inspect_fuel_tank_internal_structure_and_sealant_condition",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_28_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 5,
+      "aciklama": "Remove/install fuel tank access cover (manhole door)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_remove_install_fuel_tank_access_cover_manhole_door",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 6,
+      "aciklama": "Replace fuel boost pump",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_replace_fuel_boost_pump",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 7,
+      "aciklama": "Replace fuel crossfeed valve / actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_replace_fuel_crossfeed_valve_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 8,
+      "aciklama": "Replace engine LP fuel shut-off valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_replace_engine_lp_fuel_shut_off_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 9,
+      "aciklama": "Replace refuel/defuel coupling or valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_replace_refuel_defuel_coupling_or_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 10,
+      "aciklama": "Check operation of refuel/defuel control panel",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_check_operation_of_refuel_defuel_control_panel",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_28_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 11,
+      "aciklama": "Replace fuel quantity indicating probe / compensator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_replace_fuel_quantity_indicating_probe_compensator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 12,
+      "aciklama": "Perform BITE test of fuel quantity indicating system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_perform_bite_test_of_fuel_quantity_indicating_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_28_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 13,
+      "aciklama": "Check operation of fuel level sensors and high-level cut-off",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_28_check_operation_of_fuel_level_sensors_and_high_level_cut_off",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_28_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 14,
+      "aciklama": "Replace fuel transfer valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_replace_fuel_transfer_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 15,
+      "aciklama": "Check fuel tank magnetic level indicators (dripsticks)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_28_check_fuel_tank_magnetic_level_indicators_dripsticks",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_28_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 16,
+      "aciklama": "Perform fuel leak assessment and classification",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_perform_fuel_leak_assessment_and_classification",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_28_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 17,
+      "aciklama": "Perform pressure test of fuel system after component replacement",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_28_perform_pressure_test_of_fuel_system_after_component_replacement",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_28_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 18,
+      "aciklama": "Inspect fuel vent flame arrestor / surge tank",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_inspect_fuel_vent_flame_arrestor_surge_tank",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_28_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 19,
+      "aciklama": "Check APU fuel feed pump and shut-off valve operation",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_28_check_apu_fuel_feed_pump_and_shut_off_valve_operation",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_28_20",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_28",
+      "no": 20,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_28_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_29_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 1,
+      "aciklama": "Pressurize/depressurize the hydraulic reservoir",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_pressurize_depressurize_the_hydraulic_reservoir",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_29_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 2,
+      "aciklama": "Replace engine-driven pump",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_engine_driven_pump",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 3,
+      "aciklama": "Replace electric motor-driven hydraulic pump",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_electric_motor_driven_hydraulic_pump",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 4,
+      "aciklama": "Remove/install Power Transfer Unit (PTU)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_remove_install_power_transfer_unit_ptu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 5,
+      "aciklama": "Inspect Ram Air Turbine (RAT) hydraulic pump and stowage",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_inspect_ram_air_turbine_rat_hydraulic_pump_and_stowage",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 6,
+      "aciklama": "Replace hydraulic system pressure filter element",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_hydraulic_system_pressure_filter_element",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 7,
+      "aciklama": "Replace hydraulic system return filter element",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_hydraulic_system_return_filter_element",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 8,
+      "aciklama": "Replace hydraulic case drain filter element",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_hydraulic_case_drain_filter_element",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 9,
+      "aciklama": "Inspect filter clogging indicators / differential pressure buttons",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_inspect_filter_clogging_indicators_differential_pressure_buttons",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 10,
+      "aciklama": "Replace hydraulic accumulator or check pre-charge pressure",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_replace_hydraulic_accumulator_or_check_pre_charge_pressure",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 11,
+      "aciklama": "Replace hydraulic fire shut-off valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_hydraulic_fire_shut_off_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 12,
+      "aciklama": "Replace hydraulic priority valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_hydraulic_priority_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 13,
+      "aciklama": "Replace hydraulic pressure transmitter / switch",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_replace_hydraulic_pressure_transmitter_switch",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_29_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 14,
+      "aciklama": "Perform operational test of electric hydraulic pumps",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_perform_operational_test_of_electric_hydraulic_pumps",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_29_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 15,
+      "aciklama": "Perform operational test of PTU",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_perform_operational_test_of_ptu",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_29_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 16,
+      "aciklama": "Inspect hydraulic reservoirs, sight gauges and air pressure",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_inspect_hydraulic_reservoirs_sight_gauges_and_air_pressure",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 17,
+      "aciklama": "Inspect hydraulic flexible hoses and tubing in wheel well",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_inspect_hydraulic_flexible_hoses_and_tubing_in_wheel_well",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 18,
+      "aciklama": "Perform hydraulic system bleeding after component change",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_perform_hydraulic_system_bleeding_after_component_change",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 19,
+      "aciklama": "Take hydraulic fluid sample for contamination analysis",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_29_take_hydraulic_fluid_sample_for_contamination_analysis",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_20",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 20,
+      "aciklama": "Check hydraulic leak rates against AMM limits",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_check_hydraulic_leak_rates_against_amm_limits",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_29_21",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_29",
+      "no": 21,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_29_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_30_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 1,
+      "aciklama": "Replace anti-ice/de-ice valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_replace_anti_ice_de_ice_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_30_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 2,
+      "aciklama": "Replace wiper motor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_replace_wiper_motor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_30_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 3,
+      "aciklama": "Replace windshield wiper blade and check arm tension",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_replace_windshield_wiper_blade_and_check_arm_tension",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_30_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 4,
+      "aciklama": "Check operation of wing anti-ice system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_check_operation_of_wing_anti_ice_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_30_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 5,
+      "aciklama": "Check operation of engine air intake anti-ice system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_check_operation_of_engine_air_intake_anti_ice_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_30_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 6,
+      "aciklama": "Perform operational test of pitot/static probe and TAT heating",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_30_perform_operational_test_of_pitot_static_probe_and_tat_heating",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_30_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 7,
+      "aciklama": "Perform operational test of windshield heating system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_30_perform_operational_test_of_windshield_heating_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_30_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 8,
+      "aciklama": "Check heated drain masts and water line heaters",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_check_heated_drain_masts_and_water_line_heaters",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_30_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_30",
+      "no": 9,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_30_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_31_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 1,
+      "aciklama": "Replace flight data recorder",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_replace_flight_data_recorder",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 2,
+      "aciklama": "Bite test of the ECAM/EICAS",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_bite_test_of_the_ecam_eicas",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_31_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 3,
+      "aciklama": "Remove/install cockpit display unit (DU)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_remove_install_cockpit_display_unit_du",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 4,
+      "aciklama": "Remove/install Display Management Computer (DMC) / symbol generator",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_31_remove_install_display_management_computer_dmc_symbol_generator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 5,
+      "aciklama": "Remove/install Flight Warning Computer (FWC)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_remove_install_flight_warning_computer_fwc",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 6,
+      "aciklama": "Remove/install System Data Acquisition Concentrator (SDAC)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_31_remove_install_system_data_acquisition_concentrator_sdac",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 7,
+      "aciklama": "Remove/install Digital Flight Data Acquisition Unit (DFDAU)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_31_remove_install_digital_flight_data_acquisition_unit_dfdau",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 8,
+      "aciklama": "Check Flight Data Recorder (FDR) underwater locator beacon battery",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_31_check_flight_data_recorder_fdr_underwater_locator_beacon_battery",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_31_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 9,
+      "aciklama": "Replace cockpit clock",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_replace_cockpit_clock",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 10,
+      "aciklama": "Perform lamp/annunciator test in flight compartment",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_perform_lamp_annunciator_test_in_flight_compartment",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_31_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 11,
+      "aciklama": "Replace printer paper and test cockpit printer",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_replace_printer_paper_and_test_cockpit_printer",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_31_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 12,
+      "aciklama": "Download data from Quick Access Recorder (QAR)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_download_data_from_quick_access_recorder_qar",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_31_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_31",
+      "no": 13,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_31_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_32_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 1,
+      "aciklama": "Perform operational test of the landing gear & doors",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_perform_operational_test_of_the_landing_gear_doors",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_32_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 2,
+      "aciklama": "Replace brake unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_replace_brake_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 3,
+      "aciklama": "Remove/install main landing gear wheel assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_remove_install_main_landing_gear_wheel_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 4,
+      "aciklama": "Remove/install nose landing gear wheel assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_remove_install_nose_landing_gear_wheel_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 5,
+      "aciklama": "Inspect main and nose landing gear tires for wear and damage",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_inspect_main_and_nose_landing_gear_tires_for_wear_and_damage",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 6,
+      "aciklama": "Check brake wear indicator pins under pressure",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_check_brake_wear_indicator_pins_under_pressure",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 7,
+      "aciklama": "Bleed hydraulic brake system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_bleed_hydraulic_brake_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 8,
+      "aciklama": "Replace brake temperature sensor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_replace_brake_temperature_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 9,
+      "aciklama": "Replace anti-skid / brake control valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_replace_anti_skid_brake_control_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 10,
+      "aciklama": "Replace wheel speed transducer (tachometer)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_replace_wheel_speed_transducer_tachometer",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 11,
+      "aciklama": "Inspect main landing gear shock strut, torque links and side brace",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_inspect_main_landing_gear_shock_strut_torque_links_and_side_brace",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 12,
+      "aciklama": "Inspect nose landing gear shock strut and drag brace",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_inspect_nose_landing_gear_shock_strut_and_drag_brace",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 13,
+      "aciklama": "Inspect landing gear doors, hinges and actuating cylinders",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_inspect_landing_gear_doors_hinges_and_actuating_cylinders",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 14,
+      "aciklama": "Replace landing gear uplock / downlock proximity sensor",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_replace_landing_gear_uplock_downlock_proximity_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 15,
+      "aciklama": "Rig/adjust landing gear proximity sensor target clearance",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_rig_adjust_landing_gear_proximity_sensor_target_clearance",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 16,
+      "aciklama": "Remove/install Landing Gear Control and Interface Unit (LGCIU)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_remove_install_landing_gear_control_and_interface_unit_lgciu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 17,
+      "aciklama": "Perform operational test of nose wheel steering system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_perform_operational_test_of_nose_wheel_steering_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_32_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 18,
+      "aciklama": "Replace nose wheel steering servo valve / actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_replace_nose_wheel_steering_servo_valve_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 19,
+      "aciklama": "Perform operational check of alternate/emergency gear extension",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_perform_operational_check_of_alternate_emergency_gear_extension",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_32_20",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 20,
+      "aciklama": "Inspect landing gear retraction actuator and dressed harnesses",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_inspect_landing_gear_retraction_actuator_and_dressed_harnesses",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_21",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 21,
+      "aciklama": "Lubricate main and nose landing gear grease points",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_lubricate_main_and_nose_landing_gear_grease_points",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_32_22",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 22,
+      "aciklama": "Check brake accumulator nitrogen pre-charge pressure",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_check_brake_accumulator_nitrogen_pre_charge_pressure",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_32_23",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 23,
+      "aciklama": "Replace parking brake selector valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_replace_parking_brake_selector_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_32_24",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 24,
+      "aciklama": "Perform BITE test of braking and steering control unit (BSCU)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_32_perform_bite_test_of_braking_and_steering_control_unit_bscu",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_32_25",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 25,
+      "aciklama": "Check oleo extension dimension against weight chart",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_check_oleo_extension_dimension_against_weight_chart",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_32_26",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_32",
+      "no": 26,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_32_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_33_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 1,
+      "aciklama": "Replace rotating beacon",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_33_replace_rotating_beacon",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_33_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 2,
+      "aciklama": "Replace landing lights",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_33_replace_landing_lights",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_33_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 3,
+      "aciklama": "Replace navigation / position light unit or lamp",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_33_replace_navigation_position_light_unit_or_lamp",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_33_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 4,
+      "aciklama": "Replace strobe / anti-collision light unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_33_replace_strobe_anti_collision_light_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_33_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 5,
+      "aciklama": "Replace taxi and runway turn-off light",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_33_replace_taxi_and_runway_turn_off_light",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_33_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 6,
+      "aciklama": "Check operation of cockpit dome, flood and instrument lighting",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_33_check_operation_of_cockpit_dome_flood_and_instrument_lighting",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_33_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 7,
+      "aciklama": "Check operation of cabin lighting and passenger signs",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_33_check_operation_of_cabin_lighting_and_passenger_signs",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_33_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 8,
+      "aciklama": "Perform operational test of interior and exterior emergency lights",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_33_perform_operational_test_of_interior_and_exterior_emergency_lights",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_33_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_33",
+      "no": 9,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_33_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_34_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 1,
+      "aciklama": "Check navigation instruments in the flight compartment",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_34_check_navigation_instruments_in_the_flight_compartment",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_34_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 2,
+      "aciklama": "Align IRS system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_align_irs_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_34_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 3,
+      "aciklama": "Remove/install Air Data / Inertial Reference Unit (ADIRU)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_34_remove_install_air_data_inertial_reference_unit_adiru",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_34_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 4,
+      "aciklama": "Remove/install pitot probe or static port plate",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_remove_install_pitot_probe_or_static_port_plate",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_34_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 5,
+      "aciklama": "Replace Angle of Attack (AOA) sensor / vane",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_replace_angle_of_attack_aoa_sensor_vane",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_34_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 6,
+      "aciklama": "Replace Total Air Temperature (TAT) sensor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_replace_total_air_temperature_tat_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_34_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 7,
+      "aciklama": "Remove/install Radio Altimeter transceiver or antenna",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_34_remove_install_radio_altimeter_transceiver_or_antenna",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_34_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 8,
+      "aciklama": "Remove/install weather radar transceiver or antenna drive",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_34_remove_install_weather_radar_transceiver_or_antenna_drive",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_34_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_34",
+      "no": 9,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_34_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_35_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 1,
+      "aciklama": "Inspect on-board oxygen equipment",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_35_inspect_on_board_oxygen_equipment",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_35_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 2,
+      "aciklama": "Replace crew oxygen cylinder",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_35_replace_crew_oxygen_cylinder",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_35_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 3,
+      "aciklama": "Perform leak check on oxygen connections after replacement",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_35_perform_leak_check_on_oxygen_connections_after_replacement",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_35_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 4,
+      "aciklama": "Check crew oxygen mask and regulator operation (test/reset)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_35_check_crew_oxygen_mask_and_regulator_operation_test_reset",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_35_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 5,
+      "aciklama": "Check crew oxygen pressure indication on cockpit display",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_35_check_crew_oxygen_pressure_indication_on_cockpit_display",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_35_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 6,
+      "aciklama": "Inspect chemical oxygen generators in PSU (Passenger Service Unit)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_35_inspect_chemical_oxygen_generators_in_psu_passenger_service_unit",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_35_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 7,
+      "aciklama": "Remove/install chemical oxygen generator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_35_remove_install_chemical_oxygen_generator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_35_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 8,
+      "aciklama": "Perform operational test of passenger oxygen mask deployment doors",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_35_perform_operational_test_of_passenger_oxygen_mask_deployment_doors",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_35_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 9,
+      "aciklama": "Inspect portable oxygen bottles and masks in cabin",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_35_inspect_portable_oxygen_bottles_and_masks_in_cabin",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_35_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 10,
+      "aciklama": "Check overboard discharge green thermal indicator disc",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_35_check_overboard_discharge_green_thermal_indicator_disc",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_35_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 11,
+      "aciklama": "Replace crew oxygen mask stowage box assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_35_replace_crew_oxygen_mask_stowage_box_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_35_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_35",
+      "no": 12,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_35_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_36_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 1,
+      "aciklama": "Replace precooler",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_replace_precooler",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 2,
+      "aciklama": "Check pneumatic system pressure",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_check_pneumatic_system_pressure",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_36_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 3,
+      "aciklama": "Replace engine bleed air pressure regulating valve (PRV)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_36_replace_engine_bleed_air_pressure_regulating_valve_prv",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 4,
+      "aciklama": "Replace High Pressure (HP) bleed valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_replace_high_pressure_hp_bleed_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 5,
+      "aciklama": "Replace fan air valve (FAV)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_replace_fan_air_valve_fav",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 6,
+      "aciklama": "Replace crossbleed valve and check manual/auto operation",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_36_replace_crossbleed_valve_and_check_manual_auto_operation",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 7,
+      "aciklama": "Replace APU bleed load valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_replace_apu_bleed_load_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 8,
+      "aciklama": "Replace bleed air temperature sensor / thermostat",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_replace_bleed_air_temperature_sensor_thermostat",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 9,
+      "aciklama": "Replace pneumatic overheat detection sensing element",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_replace_pneumatic_overheat_detection_sensing_element",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 10,
+      "aciklama": "Perform operational test of pneumatic overheat detection system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_36_perform_operational_test_of_pneumatic_overheat_detection_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_36_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 11,
+      "aciklama": "Remove/install Bleed Monitoring Computer (BMC)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_remove_install_bleed_monitoring_computer_bmc",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_36_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 12,
+      "aciklama": "Inspect pneumatic ducts, bellows and V-band clamps",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_inspect_pneumatic_ducts_bellows_and_v_band_clamps",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_36_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_36",
+      "no": 13,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_36_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_38_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 1,
+      "aciklama": "Pressurize water tank manually",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_pressurize_water_tank_manually",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_38_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 2,
+      "aciklama": "Replace water tank filter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_replace_water_tank_filter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 3,
+      "aciklama": "Drain and flush potable water system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_drain_and_flush_potable_water_system",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_38_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 4,
+      "aciklama": "Sterilize/disinfect potable water system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_sterilize_disinfect_potable_water_system",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_38_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 5,
+      "aciklama": "Replace potable water quantity transmitter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_replace_potable_water_quantity_transmitter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 6,
+      "aciklama": "Replace water heater in lavatory",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_replace_water_heater_in_lavatory",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 7,
+      "aciklama": "Replace lavatory faucet / water shut-off valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_replace_lavatory_faucet_water_shut_off_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 8,
+      "aciklama": "Replace potable water service and drain panel valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_replace_potable_water_service_and_drain_panel_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 9,
+      "aciklama": "Inspect waste tank and vacuum generator assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_inspect_waste_tank_and_vacuum_generator_assembly",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_38_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 10,
+      "aciklama": "Replace toilet flush valve / rinse valve assembly",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_replace_toilet_flush_valve_rinse_valve_assembly",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 11,
+      "aciklama": "Remove/install toilet bowl assembly / shroud",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_remove_install_toilet_bowl_assembly_shroud",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_38_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 12,
+      "aciklama": "Clear blockage in vacuum waste line",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_clear_blockage_in_vacuum_waste_line",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_38_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 13,
+      "aciklama": "Perform operational test of vacuum toilet system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_perform_operational_test_of_vacuum_toilet_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_38_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_38",
+      "no": 14,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_38_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_45_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_45",
+      "no": 1,
+      "aciklama": "Retrieve data from central maintenance unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_45_retrieve_data_from_central_maintenance_unit",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_45_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_45",
+      "no": 2,
+      "aciklama": "Print out last leg report",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_45_print_out_last_leg_report",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_45_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_45",
+      "no": 3,
+      "aciklama": "Initiate system BITE tests via MCDU / CMC",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_45_initiate_system_bite_tests_via_mcdu_cmc",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_45_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_45",
+      "no": 4,
+      "aciklama": "Review previous legs fault history and ground scan reports",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_45_review_previous_legs_fault_history_and_ground_scan_reports",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_49_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 1,
+      "aciklama": "Start and shut-down the APU",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_start_and_shut_down_the_apu",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_49_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 2,
+      "aciklama": "Remove/install the APU",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_remove_install_the_apu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_49_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 3,
+      "aciklama": "Inspect APU compartment, mounts and fire seals",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_inspect_apu_compartment_mounts_and_fire_seals",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_49_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 4,
+      "aciklama": "Replace APU igniter plug / ignition exciter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_replace_apu_igniter_plug_ignition_exciter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_49_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 5,
+      "aciklama": "Replace APU oil filter and magnetic chip detector",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_replace_apu_oil_filter_and_magnetic_chip_detector",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_49_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 6,
+      "aciklama": "Replace APU fuel filter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_replace_apu_fuel_filter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_49_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 7,
+      "aciklama": "Remove/install Electronic Control Box (ECB)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_remove_install_electronic_control_box_ecb",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_49_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 8,
+      "aciklama": "Check APU air intake flap actuator operation",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_check_apu_air_intake_flap_actuator_operation",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_49_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 9,
+      "aciklama": "Perform borescope inspection of APU compressor and turbine",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_49_perform_borescope_inspection_of_apu_compressor_and_turbine",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_49_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 10,
+      "aciklama": "Perform operational test of APU auto/emergency shutdown",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_49_perform_operational_test_of_apu_auto_emergency_shutdown",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_49_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_49",
+      "no": 11,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_49_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_51_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_51",
+      "no": 1,
+      "aciklama": "Assess any damage on metallic materials (dent/gouge/scratch/crack)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_51_assess_any_damage_on_metallic_materials_dent_gouge_scratch_crack",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_51_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_51",
+      "no": 2,
+      "aciklama": "Treat corrosion",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_51_treat_corrosion",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_51_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_51",
+      "no": 3,
+      "aciklama": "Assess damage on composite structure (delamination/disbond)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_51_assess_damage_on_composite_structure_delamination_disbond",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_51_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_51",
+      "no": 4,
+      "aciklama": "Perform coin-tap test on honeycomb composite panel",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_51_perform_coin_tap_test_on_honeycomb_composite_panel",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_51_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_51",
+      "no": 5,
+      "aciklama": "Restore protective primer and paint finish after structural repair",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_51_restore_protective_primer_and_paint_finish_after_structural_repair",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 1,
+      "aciklama": "Inspect passenger cabin door i.a.w. AMM",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_inspect_passenger_cabin_door_i_a_w_amm",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 2,
+      "aciklama": "Check operation of emergency exits",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_check_operation_of_emergency_exits",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_52_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 3,
+      "aciklama": "Check passenger door emergency damper / actuator pressure",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_check_passenger_door_emergency_damper_actuator_pressure",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 4,
+      "aciklama": "Inspect passenger door seals, rollers, hooks and stop fittings",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_inspect_passenger_door_seals_rollers_hooks_and_stop_fittings",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 5,
+      "aciklama": "Perform rigging / locking indicator check on passenger door",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_perform_rigging_locking_indicator_check_on_passenger_door",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 6,
+      "aciklama": "Check escape slide arming/disarming mechanism on cabin door",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_check_escape_slide_arming_disarming_mechanism_on_cabin_door",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 7,
+      "aciklama": "Inspect forward and aft cargo doors, seals and hooks",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_inspect_forward_and_aft_cargo_doors_seals_and_hooks",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 8,
+      "aciklama": "Check operation of cargo door hydraulic actuator and locking",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_check_operation_of_cargo_door_hydraulic_actuator_and_locking",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_52_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 9,
+      "aciklama": "Perform manual opening/closing of cargo door with hand pump",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_perform_manual_opening_closing_of_cargo_door_with_hand_pump",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 10,
+      "aciklama": "Inspect bulk cargo / avionics access door and latches",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_inspect_bulk_cargo_avionics_access_door_and_latches",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_11",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 11,
+      "aciklama": "Check door proximity sensors and cockpit door open warnings",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_check_door_proximity_sensors_and_cockpit_door_open_warnings",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_12",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 12,
+      "aciklama": "Inspect cockpit security door, electric strikes and keypad",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_inspect_cockpit_security_door_electric_strikes_and_keypad",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_13",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 13,
+      "aciklama": "Perform operational test of cockpit door locking system",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_perform_operational_test_of_cockpit_door_locking_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_52_14",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 14,
+      "aciklama": "Inspect nose landing gear doors and attachment hinges",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_inspect_nose_landing_gear_doors_and_attachment_hinges",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_15",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 15,
+      "aciklama": "Inspect main landing gear doors and linkage rods",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_inspect_main_landing_gear_doors_and_linkage_rods",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_16",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 16,
+      "aciklama": "Inspect service panel access doors and quick-release latches",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_52_inspect_service_panel_access_doors_and_quick_release_latches",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_52_17",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 17,
+      "aciklama": "Lubricate passenger and cargo door mechanisms",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_lubricate_passenger_and_cargo_door_mechanisms",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_52_18",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 18,
+      "aciklama": "Replace damaged door seal section",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_replace_damaged_door_seal_section",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_52_19",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 19,
+      "aciklama": "Check emergency exit hatch weight and seal condition",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_check_emergency_exit_hatch_weight_and_seal_condition",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_52_20",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_52",
+      "no": 20,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_52_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_53_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_53",
+      "no": 1,
+      "aciklama": "Remove/install radome",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_53_remove_install_radome",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_53_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_53",
+      "no": 2,
+      "aciklama": "Check/replace fuselage drain",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_53_check_replace_fuselage_drain",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_53_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_53",
+      "no": 3,
+      "aciklama": "Inspect fuselage skin panels, lap joints and static ports",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_53_inspect_fuselage_skin_panels_lap_joints_and_static_ports",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_53_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_53",
+      "no": 4,
+      "aciklama": "Inspect radome lightning diverter strips and moisture seal",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_53_inspect_radome_lightning_diverter_strips_and_moisture_seal",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_54_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_54",
+      "no": 1,
+      "aciklama": "Inspect corrosion on pylon",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_54_inspect_corrosion_on_pylon",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_54_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_54",
+      "no": 2,
+      "aciklama": "Adjust nacelle cowling latches",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_54_adjust_nacelle_cowling_latches",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_54_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_54",
+      "no": 3,
+      "aciklama": "Inspect fan cowl and thrust reverser cowl hold-open rods",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_54_inspect_fan_cowl_and_thrust_reverser_cowl_hold_open_rods",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_54_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_54",
+      "no": 4,
+      "aciklama": "Inspect pylon-to-wing attachment areas and blowout panels",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_54_inspect_pylon_to_wing_attachment_areas_and_blowout_panels",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_55_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_55",
+      "no": 1,
+      "aciklama": "Check horizontal stabilizer attachments",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_55_check_horizontal_stabilizer_attachments",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_55_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_55",
+      "no": 2,
+      "aciklama": "Check vertical stabilizer attachments",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_55_check_vertical_stabilizer_attachments",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_56_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 1,
+      "aciklama": "Inspect cockpit windows",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_56_inspect_cockpit_windows",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_56_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 2,
+      "aciklama": "Replace windshield",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_56_replace_windshield",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_56_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 3,
+      "aciklama": "Inspect cockpit sliding window seal and locking mechanism",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_56_inspect_cockpit_sliding_window_seal_and_locking_mechanism",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_56_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 4,
+      "aciklama": "Check cabin passenger windows for crazing, scratches and delamination",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_56_check_cabin_passenger_windows_for_crazing_scratches_and_delamination",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_56_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 5,
+      "aciklama": "Remove/install cabin inner window pane (scratch pane)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_56_remove_install_cabin_inner_window_pane_scratch_pane",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_56_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 6,
+      "aciklama": "Remove/install cabin outer structural window panel",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_56_remove_install_cabin_outer_structural_window_panel",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_56_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 7,
+      "aciklama": "Check cockpit window heating electrical connectors and sensor wires",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_56_check_cockpit_window_heating_electrical_connectors_and_sensor_wires",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_56_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_56",
+      "no": 8,
+      "aciklama": "Apply moisture seal around cockpit windshield perimeter",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_56_apply_moisture_seal_around_cockpit_windshield_perimeter",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_57_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_57",
+      "no": 1,
+      "aciklama": "Inspect rib",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_57_inspect_rib",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_57_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_57",
+      "no": 2,
+      "aciklama": "Inspect slats/flaps",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_57_inspect_slats_flaps",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_57_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_57",
+      "no": 3,
+      "aciklama": "Inspect wing leading edge and trailing edge access panels",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_57_inspect_wing_leading_edge_and_trailing_edge_access_panels",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_57_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_57",
+      "no": 4,
+      "aciklama": "Inspect wing tip / sharklet / winglet structure and static dischargers",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_57_inspect_wing_tip_sharklet_winglet_structure_and_static_dischargers",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_57_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_57",
+      "no": 5,
+      "aciklama": "Inspect wing lower skin and fuel tank access door interfaces",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_57_inspect_wing_lower_skin_and_fuel_tank_access_door_interfaces",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_57_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_57",
+      "no": 6,
+      "aciklama": "Check wing-to-fuselage fairing panels and seals",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_57_check_wing_to_fuselage_fairing_panels_and_seals",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 1,
+      "aciklama": "Replace engine",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_replace_engine",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_71_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 2,
+      "aciklama": "Inspect engine mounts",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_inspect_engine_mounts",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 3,
+      "aciklama": "Open and close fan cowls and thrust reverser cowls safely",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_71_open_and_close_fan_cowls_and_thrust_reverser_cowls_safely",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 4,
+      "aciklama": "Inspect engine air intake cowling and acoustic lining",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_71_inspect_engine_air_intake_cowling_and_acoustic_lining",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 5,
+      "aciklama": "Inspect engine drain mast and collector tank tubes",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_inspect_engine_drain_mast_and_collector_tank_tubes",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_71_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 6,
+      "aciklama": "Perform engine dry motoring / wet motoring run check",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_perform_engine_dry_motoring_wet_motoring_run_check",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 7,
+      "aciklama": "Assist in engine ground idle and leak check run",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_assist_in_engine_ground_idle_and_leak_check_run",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 8,
+      "aciklama": "Inspect engine fire seals and firewall bulkheads",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_inspect_engine_fire_seals_and_firewall_bulkheads",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 9,
+      "aciklama": "Check engine electrical harnesses and pneumatic sense lines",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_71_check_engine_electrical_harnesses_and_pneumatic_sense_lines",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_71_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_71",
+      "no": 10,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_71_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_72_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 1,
+      "aciklama": "Replace fan blade",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_replace_fan_blade",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_72_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 2,
+      "aciklama": "Inspect turbine and combustion chamber (borescope check)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_72_inspect_turbine_and_combustion_chamber_borescope_check",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_72_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 3,
+      "aciklama": "Lubricate fan blade roots and check spacer/retainer installation",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_72_lubricate_fan_blade_roots_and_check_spacer_retainer_installation",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_72_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 4,
+      "aciklama": "Inspect LP/HP compressor blades via borescope",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_inspect_lp_hp_compressor_blades_via_borescope",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_72_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 5,
+      "aciklama": "Inspect fan spinner cone and acoustic panels",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_inspect_fan_spinner_cone_and_acoustic_panels",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_72_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 6,
+      "aciklama": "Check LP rotor free rotation and abnormal noise",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_check_lp_rotor_free_rotation_and_abnormal_noise",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_72_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 7,
+      "aciklama": "Blend minor FOD nick on fan blade within AMM limits",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_blend_minor_fod_nick_on_fan_blade_within_amm_limits",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_72_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 8,
+      "aciklama": "Inspect LPT blades through exhaust nozzle",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_inspect_lpt_blades_through_exhaust_nozzle",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_72_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 9,
+      "aciklama": "Check engine magnetic chip detectors in sump drains",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_check_engine_magnetic_chip_detectors_in_sump_drains",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_72_10",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_72",
+      "no": 10,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_72_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_73_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 1,
+      "aciklama": "Replace FCU/MEC/HMU",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_replace_fcu_mec_hmu",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 2,
+      "aciklama": "Clean/replace fuel filters",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_clean_replace_fuel_filters",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 3,
+      "aciklama": "Remove/install EEC / FADEC unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_remove_install_eec_fadec_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 4,
+      "aciklama": "Remove/install engine main fuel pump",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_remove_install_engine_main_fuel_pump",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 5,
+      "aciklama": "Remove/install fuel nozzle / injector manifold segment",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_73_remove_install_fuel_nozzle_injector_manifold_segment",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 6,
+      "aciklama": "Replace fuel flow transmitter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_replace_fuel_flow_transmitter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 7,
+      "aciklama": "Replace fuel/oil heat exchanger (FOHE)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_replace_fuel_oil_heat_exchanger_fohe",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_73_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 8,
+      "aciklama": "Check fuel filter differential pressure indicator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_check_fuel_filter_differential_pressure_indicator",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_73_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_73",
+      "no": 9,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_73_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_74_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_74",
+      "no": 1,
+      "aciklama": "Perform functional test of the ignition system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_74_perform_functional_test_of_the_ignition_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_74_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_74",
+      "no": 2,
+      "aciklama": "Check glow plugs/ignitors",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_74_check_glow_plugs_ignitors",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_74_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_74",
+      "no": 3,
+      "aciklama": "Remove/install ignition exciter box",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_74_remove_install_ignition_exciter_box",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_74_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_74",
+      "no": 4,
+      "aciklama": "Remove/install high-tension igniter lead",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_74_remove_install_high_tension_igniter_lead",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_74_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_74",
+      "no": 5,
+      "aciklama": "Inspect igniter plug electrode wear against AMM limits",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_74_inspect_igniter_plug_electrode_wear_against_amm_limits",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_74_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_74",
+      "no": 6,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_74_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_75_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 1,
+      "aciklama": "Replace HP turbine active clearance control timer",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_75_replace_hp_turbine_active_clearance_control_timer",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_75_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 2,
+      "aciklama": "Replace engine anti-ice valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_75_replace_engine_anti_ice_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_75_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 3,
+      "aciklama": "Remove/install Variable Bleed Valve (VBV) actuator / component",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_75_remove_install_variable_bleed_valve_vbv_actuator_component",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_75_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 4,
+      "aciklama": "Remove/install Variable Stator Vane (VSV) actuator",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_75_remove_install_variable_stator_vane_vsv_actuator",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_75_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 5,
+      "aciklama": "Replace LPT/HPT active clearance control valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_75_replace_lpt_hpt_active_clearance_control_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_75_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 6,
+      "aciklama": "Inspect transient bleed valve (TBV) and air ducts",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_75_inspect_transient_bleed_valve_tbv_and_air_ducts",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_75_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_75",
+      "no": 7,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_75_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_76_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 1,
+      "aciklama": "Rig thrust lever",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_76_rig_thrust_lever",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_76_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 2,
+      "aciklama": "Check controls for correct assembly and locking",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_76_check_controls_for_correct_assembly_and_locking",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_76_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 3,
+      "aciklama": "Inspect thrust control quadrant and autothrottle disconnect switches",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_76_inspect_thrust_control_quadrant_and_autothrottle_disconnect_switches",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_76_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 4,
+      "aciklama": "Replace thrust lever angle (TLA) resolver / sensor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_76_replace_thrust_lever_angle_tla_resolver_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_76_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 5,
+      "aciklama": "Check engine master lever / fire shut-off switch operation",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_76_check_engine_master_lever_fire_shut_off_switch_operation",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_76_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 6,
+      "aciklama": "Perform BITE test of engine control interface",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_76_perform_bite_test_of_engine_control_interface",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_76_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 7,
+      "aciklama": "Check reverse thrust interlock mechanism",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_76_check_reverse_thrust_interlock_mechanism",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_76_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_76",
+      "no": 8,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_76_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_77_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 1,
+      "aciklama": "Test/replace engine instrument(s)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_77_test_replace_engine_instrument_s",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_77_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 2,
+      "aciklama": "Check EGT limit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_77_check_egt_limit",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_77_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 3,
+      "aciklama": "Remove/install EGT thermocouple probe / harness",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_77_remove_install_egt_thermocouple_probe_harness",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_77_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 4,
+      "aciklama": "Remove/install N1 or N2 speed sensor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_77_remove_install_n1_or_n2_speed_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_77_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 5,
+      "aciklama": "Remove/install engine vibration accelerometer / sensor",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_77_remove_install_engine_vibration_accelerometer_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_77_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 6,
+      "aciklama": "Remove/install T12 / P20 inlet probe",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_77_remove_install_t12_p20_inlet_probe",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_77_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 7,
+      "aciklama": "Check engine parameters on ECAM/EICAS during ground run",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_77_check_engine_parameters_on_ecam_eicas_during_ground_run",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_77_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 8,
+      "aciklama": "Perform BITE test of engine vibration monitoring unit (EVMU)",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_77_perform_bite_test_of_engine_vibration_monitoring_unit_evmu",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_77_09",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_77",
+      "no": 9,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_77_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_78_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 1,
+      "aciklama": "Replace jet pipe",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_78_replace_jet_pipe",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_78_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 2,
+      "aciklama": "Inspect/replace thrust reverser cowling",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_78_inspect_replace_thrust_reverser_cowling",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_78_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 3,
+      "aciklama": "Inspect exhaust cone and mixer nozzle for cracks",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_78_inspect_exhaust_cone_and_mixer_nozzle_for_cracks",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_78_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 4,
+      "aciklama": "Deactivate and reactivate thrust reverser for maintenance",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_78_deactivate_and_reactivate_thrust_reverser_for_maintenance",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_78_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 5,
+      "aciklama": "Perform operational test of thrust reverser system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_78_perform_operational_test_of_thrust_reverser_system",
+      "is_tipi": "Test"
+    },
+    {
+      "id": "b1_78_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 6,
+      "aciklama": "Replace thrust reverser actuator / directional control valve",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_78_replace_thrust_reverser_actuator_directional_control_valve",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_78_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_78",
+      "no": 7,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_78_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_79_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 1,
+      "aciklama": "Replace/check filter(s)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_79_replace_check_filter_s",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_79_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 2,
+      "aciklama": "Change engine oil",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_79_change_engine_oil",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_79_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 3,
+      "aciklama": "Inspect and clean magnetic chip detectors (MCD) / scavenge screens",
+      "uzun_mu": true,
+      "ortak_anahtar": "ata_79_inspect_and_clean_magnetic_chip_detectors_mcd_scavenge_screens",
+      "is_tipi": "Servicing"
+    },
+    {
+      "id": "b1_79_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 4,
+      "aciklama": "Remove/install engine oil quantity transmitter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_79_remove_install_engine_oil_quantity_transmitter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_79_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 5,
+      "aciklama": "Replace oil pressure or oil temperature sensor",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_79_replace_oil_pressure_or_oil_temperature_sensor",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_79_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 6,
+      "aciklama": "Remove/install lubrication & scavenge oil pump unit",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_79_remove_install_lubrication_scavenge_oil_pump_unit",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_79_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_79",
+      "no": 7,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_79_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_80_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 1,
+      "aciklama": "Replace starter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_replace_starter",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_80_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 2,
+      "aciklama": "Check cranking speed",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_check_cranking_speed",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_80_03",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 3,
+      "aciklama": "Replace starter air valve (SAV)",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_replace_starter_air_valve_sav",
+      "is_tipi": "R/I"
+    },
+    {
+      "id": "b1_80_04",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 4,
+      "aciklama": "Check pneumatic starter oil level and replenish",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_check_pneumatic_starter_oil_level_and_replenish",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_80_05",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 5,
+      "aciklama": "Inspect starter magnetic plug for metal particles",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_inspect_starter_magnetic_plug_for_metal_particles",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_80_06",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 6,
+      "aciklama": "Perform manual override check of starter air valve",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_perform_manual_override_check_of_starter_air_valve",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_80_07",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 7,
+      "aciklama": "Inspect starter V-band clamp and QAD adapter",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_inspect_starter_v_band_clamp_and_qad_adapter",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_80_08",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_80",
+      "no": 8,
+      "aciklama": "Troubleshoot faulty system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_80_troubleshoot_faulty_system",
+      "is_tipi": "Troubleshooting"
+    },
+    {
+      "id": "b1_83_01",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_83",
+      "no": 1,
+      "aciklama": "Inspect magnetic chip detector",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_83_inspect_magnetic_chip_detector",
+      "is_tipi": "Inspection"
+    },
+    {
+      "id": "b1_83_02",
+      "catalog": "B1",
+      "chapter_id": "b1_ch_83",
+      "no": 2,
+      "aciklama": "Inspect vibration isolation system",
+      "uzun_mu": false,
+      "ortak_anahtar": "ata_83_inspect_vibration_isolation_system",
+      "is_tipi": "Inspection"
+    }
+  ]
+}

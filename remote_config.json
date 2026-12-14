@@ -1,0 +1,61 @@
+{
+  "conditions": [],
+  "parameters": {
+    "ai_scan_enabled": {
+      "defaultValue": {
+        "value": "true"
+      },
+      "description": "STAMP AI ile belge tarama özelligini etkinlestirir",
+      "valueType": "BOOLEAN"
+    },
+    "ai_model": {
+      "defaultValue": {
+        "value": "gemini-3.5-flash-lite"
+      },
+      "description": "Belge taramada kullanilacak Gemini modeli",
+      "valueType": "STRING"
+    },
+    "ai_prompt_version": {
+      "defaultValue": {
+        "value": "1"
+      },
+      "description": "Aktif sistem istemi surumu",
+      "valueType": "NUMBER"
+    },
+    "ai_daily_limit": {
+      "defaultValue": {
+        "value": "10"
+      },
+      "description": "Ucretsiz gunluk AI tarama kotasi",
+      "valueType": "NUMBER"
+    },
+    "ai_pro_daily_limit": {
+      "defaultValue": {
+        "value": "100"
+      },
+      "description": "Pro surum gunluk AI tarama kotasi",
+      "valueType": "NUMBER"
+    },
+    "ai_min_app_version": {
+      "defaultValue": {
+        "value": "1.0.0"
+      },
+      "description": "AI tarama icin gereken minimum uygulama surumu",
+      "valueType": "STRING"
+    },
+    "ai_system_prompt_override": {
+      "defaultValue": {
+        "value": ""
+      },
+      "description": "Acil durumlarda sistem istemini uzaktan ezmek icin kullanilir",
+      "valueType": "STRING"
+    },
+    "ai_app_check_enabled": {
+      "defaultValue": {
+        "value": "false"
+      },
+      "description": "Play Store yayini sonrasinda Play Integrity App Check zorunlulugunu acar",
+      "valueType": "BOOLEAN"
+    }
+  }
+}

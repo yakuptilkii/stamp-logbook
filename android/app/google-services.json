@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "487676215606",
+    "project_id": "slot-ddea5",
+    "storage_bucket": "slot-ddea5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487676215606:android:d4d3c2a36a9632878f3397",
+        "android_client_info": {
+          "package_name": "app.stamplogbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOswnbQvmf4hPoE1QnwrExqxsSGKOhlFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:487676215606:android:d71dd16e4a94c2f88f3397",
+        "android_client_info": {
+          "package_name": "com.shgm.logbook.logbook"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBOswnbQvmf4hPoE1QnwrExqxsSGKOhlFs"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

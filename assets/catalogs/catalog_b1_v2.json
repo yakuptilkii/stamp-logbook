@@ -1,0 +1,4702 @@
+{
+ "catalog": "B1.1",
+ "version": 2,
+ "source": "Tablo 1: B1.1 Temel Bakım Deneyimi Kayıt Defteri (27 sayfa PDF)",
+ "totals": {
+  "chapters": 50,
+  "tasks": 465
+ },
+ "task_types": [
+  {
+   "key": "remove_install",
+   "label_tr": "Söküm/Takım",
+   "xlsx_col": "D"
+  },
+  {
+   "key": "test_adjust",
+   "label_tr": "Test/Ayar",
+   "xlsx_col": "E"
+  },
+  {
+   "key": "ground",
+   "label_tr": "Yer işlemleri",
+   "xlsx_col": "F"
+  },
+  {
+   "key": "inspect",
+   "label_tr": "Kontrol",
+   "xlsx_col": "G"
+  },
+  {
+   "key": "repair_mel",
+   "label_tr": "Tamir/MEL",
+   "xlsx_col": "H"
+  },
+  {
+   "key": "troubleshoot",
+   "label_tr": "Arıza giderme",
+   "xlsx_col": "I"
+  }
+ ],
+ "entry_fields": [
+  {
+   "key": "date",
+   "xlsx_col": "J",
+   "pdf_x": [
+    392.6,
+    437.8
+   ]
+  },
+  {
+   "key": "location",
+   "xlsx_col": "K",
+   "pdf_x": [
+    437.8,
+    484.9
+   ]
+  },
+  {
+   "key": "ac_type",
+   "xlsx_col": "L",
+   "pdf_x": [
+    484.9,
+    520.8
+   ]
+  },
+  {
+   "key": "registration",
+   "xlsx_col": "M",
+   "pdf_x": [
+    520.8,
+    549.5
+   ]
+  },
+  {
+   "key": "maintenance_type",
+   "xlsx_col": "N",
+   "pdf_x": [
+    549.5,
+    585.4
+   ]
+  },
+  {
+   "key": "duration_h",
+   "xlsx_col": "O",
+   "pdf_x": [
+    585.4,
+    623.1
+   ]
+  },
+  {
+   "key": "record_ref",
+   "xlsx_col": "P",
+   "pdf_x": [
+    623.1,
+    697.9
+   ]
+  },
+  {
+   "key": "supervisor",
+   "xlsx_col": "Q",
+   "pdf_x": [
+    697.9,
+    772.5
+   ]
+  }
+ ],
+ "pdf": {
+  "page_size_pt": [
+   841.92,
+   595.32
+  ],
+  "row_height_pt": 21.25,
+  "y_origin": "top"
+ },
+ "chapters": [
+  {
+   "code": "05-00",
+   "name": "Time limits/Maintenance checks",
+   "order": 1,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-05-01",
+     "no": 1,
+     "desc": "Perform preflight/daily check",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 162.41,
+     "xlsx_row": 5
+    },
+    {
+     "id": "B11-05-02",
+     "no": 2,
+     "desc": "Check aircraft against equipment list",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 183.65,
+     "xlsx_row": 6
+    },
+    {
+     "id": "B11-05-03",
+     "no": 3,
+     "desc": "Apply/assist zonal inspection programme in “B” or “C” check (transport category aircraft)",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 204.92,
+     "xlsx_row": 7
+    },
+    {
+     "id": "B11-05-04",
+     "no": 4,
+     "desc": "Assist carrying out a non-scheduled maintenance check i.a.w. AMM",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 226.16,
+     "xlsx_row": 8
+    },
+    {
+     "id": "B11-05-05",
+     "no": 5,
+     "desc": "Assist to fill out aircraft maintenance log book for hold item",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 247.4,
+     "xlsx_row": 9
+    },
+    {
+     "id": "B11-05-06",
+     "no": 6,
+     "desc": "Apply any airworthiness directive",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 268.64,
+     "xlsx_row": 10
+    },
+    {
+     "id": "B11-05-07",
+     "no": 7,
+     "desc": "Review records for compliance with component life limits",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 289.88,
+     "xlsx_row": 11
+    },
+    {
+     "id": "B11-05-08",
+     "no": 8,
+     "desc": "Apply/assist an inspection procedure following such as hard/side load landing, bird/ hail strike etc.",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 311.12,
+     "xlsx_row": 12
+    },
+    {
+     "id": "B11-05-09",
+     "no": 9,
+     "desc": "Apply/assist an inspection procedure following lightning strike",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 332.38,
+     "xlsx_row": 13
+    }
+   ]
+  },
+  {
+   "code": "06-00",
+   "name": "Dimensions/Areas",
+   "order": 2,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-06-01",
+     "no": 1,
+     "desc": "Locate component(s) by zone/station number",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 364.18,
+     "xlsx_row": 15
+    },
+    {
+     "id": "B11-06-02",
+     "no": 2,
+     "desc": "Perform symmetry check",
+     "type": "inspect",
+     "pdf_page": 1,
+     "pdf_y_center": 385.42,
+     "xlsx_row": 16
+    }
+   ]
+  },
+  {
+   "code": "07-00",
+   "name": "Lifting and Shoring",
+   "order": 3,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-07-01",
+     "no": 1,
+     "desc": "Assist in: Jack aircraft main or nose wheel",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 417.22,
+     "xlsx_row": 18
+    },
+    {
+     "id": "B11-07-02",
+     "no": 2,
+     "desc": "Assist in: Jack complete aircraft",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 438.46,
+     "xlsx_row": 19
+    },
+    {
+     "id": "B11-07-03",
+     "no": 3,
+     "desc": "Assist in: Sling or trestle major component",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 459.73,
+     "xlsx_row": 20
+    }
+   ]
+  },
+  {
+   "code": "08-00",
+   "name": "Levelling/Weighing",
+   "order": 4,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-08-01",
+     "no": 1,
+     "desc": "Manage leveling of aircraft",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 491.53,
+     "xlsx_row": 22
+    },
+    {
+     "id": "B11-08-02",
+     "no": 2,
+     "desc": "Assist in weighing of aircraft",
+     "type": "ground",
+     "pdf_page": 1,
+     "pdf_y_center": 512.77,
+     "xlsx_row": 23
+    },
+    {
+     "id": "B11-08-03",
+     "no": 3,
+     "desc": "Prepare aircraft for weighing",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 24
+    }
+   ]
+  },
+  {
+   "code": "09-00",
+   "name": "Towing and Taxiing",
+   "order": 5,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-09-01",
+     "no": 1,
+     "desc": "Prepare for aircraft towing",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 184.61,
+     "xlsx_row": 26
+    },
+    {
+     "id": "B11-09-02",
+     "no": 2,
+     "desc": "Be part of aircraft towing team (on ground)",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 205.88,
+     "xlsx_row": 27
+    },
+    {
+     "id": "B11-09-03",
+     "no": 3,
+     "desc": "Be part of aircraft towing team (in cockpit)",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 28
+    }
+   ]
+  },
+  {
+   "code": "10-00",
+   "name": "Parking and Mooring",
+   "order": 6,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-10-01",
+     "no": 1,
+     "desc": "Park, secure and cover aircraft",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 258.92,
+     "xlsx_row": 30
+    },
+    {
+     "id": "B11-10-02",
+     "no": 2,
+     "desc": "Secure engine rotor blades",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 280.16,
+     "xlsx_row": 31
+    },
+    {
+     "id": "B11-10-03",
+     "no": 3,
+     "desc": "Assist in position aircraft in maintenance dock",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 301.4,
+     "xlsx_row": 32
+    }
+   ]
+  },
+  {
+   "code": "11-00",
+   "name": "Placards and Markings",
+   "order": 7,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-11-01",
+     "no": 1,
+     "desc": "Check aircraft for correct placards",
+     "type": "inspect",
+     "pdf_page": 2,
+     "pdf_y_center": 333.22,
+     "xlsx_row": 34
+    },
+    {
+     "id": "B11-11-02",
+     "no": 2,
+     "desc": "Check aircraft for correct markings",
+     "type": "inspect",
+     "pdf_page": 2,
+     "pdf_y_center": 354.46,
+     "xlsx_row": 35
+    }
+   ]
+  },
+  {
+   "code": "12-00",
+   "name": "Servicing",
+   "order": 8,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-12-01",
+     "no": 1,
+     "desc": "Refuel aircraft (pressure)",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 386.26,
+     "xlsx_row": 37
+    },
+    {
+     "id": "B11-12-02",
+     "no": 2,
+     "desc": "Defuel aircraft (pressure)",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 407.5,
+     "xlsx_row": 38
+    },
+    {
+     "id": "B11-12-03",
+     "no": 3,
+     "desc": "Check/adjust tire pressures",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 428.74,
+     "xlsx_row": 39
+    },
+    {
+     "id": "B11-12-04",
+     "no": 4,
+     "desc": "Check/replenish engine oil level",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 450.01,
+     "xlsx_row": 40
+    },
+    {
+     "id": "B11-12-05",
+     "no": 5,
+     "desc": "Check/replenish IDG/CSD oil level",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 471.25,
+     "xlsx_row": 41
+    },
+    {
+     "id": "B11-12-06",
+     "no": 6,
+     "desc": "Check/replenish hydraulic fluid level",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 492.49,
+     "xlsx_row": 42
+    },
+    {
+     "id": "B11-12-07",
+     "no": 7,
+     "desc": "Lubricate flight controls (flap, slat, elevator, rudder or aileron)",
+     "type": "ground",
+     "pdf_page": 2,
+     "pdf_y_center": 513.73,
+     "xlsx_row": 43
+    },
+    {
+     "id": "B11-12-08",
+     "no": 8,
+     "desc": "Lubricate landing gear & doors",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 44
+    },
+    {
+     "id": "B11-12-09",
+     "no": 9,
+     "desc": "Check/replenish accumulator pressure",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 45
+    },
+    {
+     "id": "B11-12-10",
+     "no": 10,
+     "desc": "Connect electrical ground power",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 46
+    },
+    {
+     "id": "B11-12-11",
+     "no": 11,
+     "desc": "Establish air starter",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 47
+    },
+    {
+     "id": "B11-12-12",
+     "no": 12,
+     "desc": "Service toilet/potable water system",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 48
+    }
+   ]
+  },
+  {
+   "code": "20-00",
+   "name": "Standart Practices",
+   "order": 9,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-20-01",
+     "no": 1,
+     "desc": "Check bonding",
+     "type": "inspect",
+     "pdf_page": 3,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 50
+    },
+    {
+     "id": "B11-20-02",
+     "no": 2,
+     "desc": "Change bonding strips",
+     "type": "repair_mel",
+     "pdf_page": 3,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 51
+    },
+    {
+     "id": "B11-20-03",
+     "no": 3,
+     "desc": "Repair faulty wiring",
+     "type": "repair_mel",
+     "pdf_page": 3,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 52
+    },
+    {
+     "id": "B11-20-04",
+     "no": 4,
+     "desc": "Repair connector",
+     "type": "repair_mel",
+     "pdf_page": 3,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 53
+    },
+    {
+     "id": "B11-20-05",
+     "no": 5,
+     "desc": "Perform grounding aircraft",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 54
+    },
+    {
+     "id": "B11-20-06",
+     "no": 6,
+     "desc": "Prepare and apply sealant",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 55
+    },
+    {
+     "id": "B11-20-07",
+     "no": 7,
+     "desc": "Repair hose/pipe",
+     "type": "repair_mel",
+     "pdf_page": 3,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 56
+    },
+    {
+     "id": "B11-20-08",
+     "no": 8,
+     "desc": "Implement ESDS procedures",
+     "type": "ground",
+     "pdf_page": 3,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 57
+    },
+    {
+     "id": "B11-20-09",
+     "no": 9,
+     "desc": "Wear-out screw",
+     "type": "repair_mel",
+     "pdf_page": 3,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 58
+    }
+   ]
+  },
+  {
+   "code": "21-00",
+   "name": "Air Conditioning",
+   "order": 10,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-21-01",
+     "no": 1,
+     "desc": "Check operation of air conditioning system",
+     "type": "test_adjust",
+     "pdf_page": 3,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 60
+    },
+    {
+     "id": "B11-21-02",
+     "no": 2,
+     "desc": "Replace flow control valve",
+     "type": "remove_install",
+     "pdf_page": 3,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 61
+    },
+    {
+     "id": "B11-21-03",
+     "no": 3,
+     "desc": "Replace air cooling system component (reheater, extractor, condenser etc)",
+     "type": "remove_install",
+     "pdf_page": 3,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 62
+    },
+    {
+     "id": "B11-21-04",
+     "no": 4,
+     "desc": "Check/replenish air cycle unit oil",
+     "type": "ground",
+     "pdf_page": 4,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 63
+    },
+    {
+     "id": "B11-21-05",
+     "no": 5,
+     "desc": "Replace heat exchanger",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 64
+    },
+    {
+     "id": "B11-21-06",
+     "no": 6,
+     "desc": "Replace cabin blower/recirculation fan",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 65
+    },
+    {
+     "id": "B11-21-07",
+     "no": 7,
+     "desc": "Replace recirculation filter",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 66
+    },
+    {
+     "id": "B11-21-08",
+     "no": 8,
+     "desc": "Functionally test pack temperature control",
+     "type": "test_adjust",
+     "pdf_page": 4,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 67
+    },
+    {
+     "id": "B11-21-09",
+     "no": 9,
+     "desc": "Functionally test trim/hot air valves",
+     "type": "test_adjust",
+     "pdf_page": 4,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 68
+    },
+    {
+     "id": "B11-21-10",
+     "no": 10,
+     "desc": "De-activate/re-activate pack temperature control",
+     "type": "repair_mel",
+     "pdf_page": 4,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 69
+    },
+    {
+     "id": "B11-21-11",
+     "no": 11,
+     "desc": "Replace zone temperature sensor",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 70
+    },
+    {
+     "id": "B11-21-12",
+     "no": 12,
+     "desc": "Check operation of pressurisation system",
+     "type": "test_adjust",
+     "pdf_page": 4,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 71
+    },
+    {
+     "id": "B11-21-13",
+     "no": 13,
+     "desc": "Replace pressurisation controller",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 72
+    },
+    {
+     "id": "B11-21-14",
+     "no": 14,
+     "desc": "Clean outflow valve",
+     "type": "ground",
+     "pdf_page": 4,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 73
+    },
+    {
+     "id": "B11-21-15",
+     "no": 15,
+     "desc": "Functionally test outflow valve operation",
+     "type": "test_adjust",
+     "pdf_page": 4,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 74
+    },
+    {
+     "id": "B11-21-16",
+     "no": 16,
+     "desc": "Replace safety valve",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 75
+    },
+    {
+     "id": "B11-21-17",
+     "no": 17,
+     "desc": "De-activate/re-activate cargo isolation valve",
+     "type": "repair_mel",
+     "pdf_page": 4,
+     "pdf_y_center": 428.98,
+     "xlsx_row": 76
+    },
+    {
+     "id": "B11-21-18",
+     "no": 18,
+     "desc": "De-activate/re-activate avionics ventilation components",
+     "type": "repair_mel",
+     "pdf_page": 4,
+     "pdf_y_center": 450.25,
+     "xlsx_row": 77
+    },
+    {
+     "id": "B11-21-19",
+     "no": 19,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 4,
+     "pdf_y_center": 471.49,
+     "xlsx_row": 78
+    }
+   ]
+  },
+  {
+   "code": "22-00",
+   "name": "Auto flight",
+   "order": 11,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-22-01",
+     "no": 1,
+     "desc": "Check flight management systems",
+     "type": "inspect",
+     "pdf_page": 4,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 80
+    },
+    {
+     "id": "B11-22-02",
+     "no": 2,
+     "desc": "Install hydraulical servos",
+     "type": "remove_install",
+     "pdf_page": 4,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 81
+    },
+    {
+     "id": "B11-22-03",
+     "no": 3,
+     "desc": "Rig bridle cables",
+     "type": "test_adjust",
+     "pdf_page": 5,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 82
+    },
+    {
+     "id": "B11-22-04",
+     "no": 4,
+     "desc": "Replace control panel",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 83
+    },
+    {
+     "id": "B11-22-05",
+     "no": 5,
+     "desc": "Replacement of the auto flight system LRUs in case of fly-by-wire aircraft",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 84
+    }
+   ]
+  },
+  {
+   "code": "23-00",
+   "name": "Communications",
+   "order": 12,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-23-01",
+     "no": 1,
+     "desc": "Replace HF/VHF com unit",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 86
+    },
+    {
+     "id": "B11-23-02",
+     "no": 2,
+     "desc": "Replace static discharge wicks",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 87
+    },
+    {
+     "id": "B11-23-03",
+     "no": 3,
+     "desc": "Check operation of radios",
+     "type": "inspect",
+     "pdf_page": 5,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 88
+    },
+    {
+     "id": "B11-23-04",
+     "no": 4,
+     "desc": "Perform operational check of passenger address system",
+     "type": "test_adjust",
+     "pdf_page": 5,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 89
+    },
+    {
+     "id": "B11-23-05",
+     "no": 5,
+     "desc": "Functionally check audio integrating system",
+     "type": "test_adjust",
+     "pdf_page": 5,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 90
+    },
+    {
+     "id": "B11-23-06",
+     "no": 6,
+     "desc": "Check flight/service interphone system",
+     "type": "inspect",
+     "pdf_page": 5,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 91
+    },
+    {
+     "id": "B11-23-07",
+     "no": 7,
+     "desc": "Check flight/ground crew call system",
+     "type": "inspect",
+     "pdf_page": 5,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 92
+    },
+    {
+     "id": "B11-23-08",
+     "no": 8,
+     "desc": "Check ELT for compliance with regulations",
+     "type": "inspect",
+     "pdf_page": 5,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 93
+    },
+    {
+     "id": "B11-23-09",
+     "no": 9,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 5,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 94
+    }
+   ]
+  },
+  {
+   "code": "24-00",
+   "name": "Electrical Power",
+   "order": 13,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-24-01",
+     "no": 1,
+     "desc": "Assist in: Charge lead/acid battery (emerg)",
+     "type": "ground",
+     "pdf_page": 5,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 96
+    },
+    {
+     "id": "B11-24-02",
+     "no": 2,
+     "desc": "Assist in: Charge Ni-Cad battery",
+     "type": "ground",
+     "pdf_page": 5,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 97
+    },
+    {
+     "id": "B11-24-03",
+     "no": 3,
+     "desc": "Change emergency battery/ power supply",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 98
+    },
+    {
+     "id": "B11-24-04",
+     "no": 4,
+     "desc": "Replace integrated drive generator/constant speed drive/generator",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 99
+    },
+    {
+     "id": "B11-24-05",
+     "no": 5,
+     "desc": "Replace IDG/ CSD oil cooler",
+     "type": "remove_install",
+     "pdf_page": 5,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 100
+    },
+    {
+     "id": "B11-24-06",
+     "no": 6,
+     "desc": "Replace IDG/ CSD filter",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 101
+    },
+    {
+     "id": "B11-24-07",
+     "no": 7,
+     "desc": "Check AC/DC voltage indication",
+     "type": "inspect",
+     "pdf_page": 6,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 102
+    },
+    {
+     "id": "B11-24-08",
+     "no": 8,
+     "desc": "Replace relay",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 103
+    },
+    {
+     "id": "B11-24-09",
+     "no": 9,
+     "desc": "Replace switch",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 104
+    },
+    {
+     "id": "B11-24-10",
+     "no": 10,
+     "desc": "Replace circuit breaker",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 105
+    },
+    {
+     "id": "B11-24-11",
+     "no": 11,
+     "desc": "Adjust voltage regulator",
+     "type": "test_adjust",
+     "pdf_page": 6,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 106
+    },
+    {
+     "id": "B11-24-12",
+     "no": 12,
+     "desc": "Change voltage regulator",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 107
+    },
+    {
+     "id": "B11-24-13",
+     "no": 13,
+     "desc": "Amend electrical load anlysis report",
+     "type": "inspect",
+     "pdf_page": 6,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 108
+    },
+    {
+     "id": "B11-24-14",
+     "no": 14,
+     "desc": "Repair/replace electrical feeder cable",
+     "type": "repair_mel",
+     "pdf_page": 6,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 109
+    },
+    {
+     "id": "B11-24-15",
+     "no": 15,
+     "desc": "Replace T/R unit",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 110
+    },
+    {
+     "id": "B11-24-16",
+     "no": 16,
+     "desc": "Replace engine generator control unit",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 111
+    },
+    {
+     "id": "B11-24-17",
+     "no": 17,
+     "desc": "Replace inverter",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 112
+    },
+    {
+     "id": "B11-24-18",
+     "no": 18,
+     "desc": "Perform functional check of integrated drive generator/constant speed drive/generator",
+     "type": "test_adjust",
+     "pdf_page": 6,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 113
+    },
+    {
+     "id": "B11-24-19",
+     "no": 19,
+     "desc": "Perform functional check of voltage regulator",
+     "type": "test_adjust",
+     "pdf_page": 6,
+     "pdf_y_center": 428.98,
+     "xlsx_row": 114
+    },
+    {
+     "id": "B11-24-20",
+     "no": 20,
+     "desc": "Perform functional check of emergency generation system",
+     "type": "test_adjust",
+     "pdf_page": 6,
+     "pdf_y_center": 450.25,
+     "xlsx_row": 115
+    },
+    {
+     "id": "B11-24-21",
+     "no": 21,
+     "desc": "Perform using standby power",
+     "type": "test_adjust",
+     "pdf_page": 6,
+     "pdf_y_center": 471.49,
+     "xlsx_row": 116
+    },
+    {
+     "id": "B11-24-22",
+     "no": 22,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 6,
+     "pdf_y_center": 492.73,
+     "xlsx_row": 117
+    }
+   ]
+  },
+  {
+   "code": "25-00",
+   "name": "Equipment/Furnishings",
+   "order": 14,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-25-01",
+     "no": 1,
+     "desc": "Replace crew seats",
+     "type": "remove_install",
+     "pdf_page": 6,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 119
+    },
+    {
+     "id": "B11-25-02",
+     "no": 2,
+     "desc": "Check inertia reels of crew seats",
+     "type": "inspect",
+     "pdf_page": 7,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 120
+    },
+    {
+     "id": "B11-25-03",
+     "no": 3,
+     "desc": "Replace passenger seats",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 121
+    },
+    {
+     "id": "B11-25-04",
+     "no": 4,
+     "desc": "Check passenger seats/belts for security",
+     "type": "inspect",
+     "pdf_page": 7,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 122
+    },
+    {
+     "id": "B11-25-05",
+     "no": 5,
+     "desc": "Repair seat upholstery",
+     "type": "repair_mel",
+     "pdf_page": 7,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 123
+    },
+    {
+     "id": "B11-25-06",
+     "no": 6,
+     "desc": "Change cabin configuration",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 124
+    },
+    {
+     "id": "B11-25-07",
+     "no": 7,
+     "desc": "Remove and install ceiling and sidewall panels",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 125
+    },
+    {
+     "id": "B11-25-08",
+     "no": 8,
+     "desc": "Remove and install passenger compartment floor panel",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 126
+    },
+    {
+     "id": "B11-25-09",
+     "no": 9,
+     "desc": "Remove and install light covers",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 127
+    },
+    {
+     "id": "B11-25-10",
+     "no": 10,
+     "desc": "Remove and install passenger service unit",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 128
+    },
+    {
+     "id": "B11-25-11",
+     "no": 11,
+     "desc": "Remove/install galley",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 129
+    },
+    {
+     "id": "B11-25-12",
+     "no": 12,
+     "desc": "Remove/install lavatory",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 130
+    },
+    {
+     "id": "B11-25-13",
+     "no": 13,
+     "desc": "Inspect lavatory waste bin flap closure",
+     "type": "inspect",
+     "pdf_page": 7,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 131
+    },
+    {
+     "id": "B11-25-14",
+     "no": 14,
+     "desc": "Repair toilet waste container",
+     "type": "repair_mel",
+     "pdf_page": 7,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 132
+    },
+    {
+     "id": "B11-25-15",
+     "no": 15,
+     "desc": "Check cargo compartment integrity",
+     "type": null,
+     "pdf_page": 7,
+     "pdf_y_center": 428.98,
+     "xlsx_row": 133
+    },
+    {
+     "id": "B11-25-16",
+     "no": 16,
+     "desc": "Check/install cargo blowout panel",
+     "type": "inspect",
+     "pdf_page": 7,
+     "pdf_y_center": 450.25,
+     "xlsx_row": 134
+    },
+    {
+     "id": "B11-25-17",
+     "no": 17,
+     "desc": "Replace cargo loading system equipment",
+     "type": "remove_install",
+     "pdf_page": 7,
+     "pdf_y_center": 471.49,
+     "xlsx_row": 135
+    },
+    {
+     "id": "B11-25-18",
+     "no": 18,
+     "desc": "Test cargo loading system",
+     "type": "test_adjust",
+     "pdf_page": 7,
+     "pdf_y_center": 492.73,
+     "xlsx_row": 136
+    },
+    {
+     "id": "B11-25-19",
+     "no": 19,
+     "desc": "Check emergency equipment",
+     "type": "inspect",
+     "pdf_page": 7,
+     "pdf_y_center": 513.97,
+     "xlsx_row": 137
+    },
+    {
+     "id": "B11-25-20",
+     "no": 20,
+     "desc": "Check escape slide pressure",
+     "type": "inspect",
+     "pdf_page": 8,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 138
+    },
+    {
+     "id": "B11-25-21",
+     "no": 21,
+     "desc": "Replace escape slides",
+     "type": "remove_install",
+     "pdf_page": 8,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 139
+    },
+    {
+     "id": "B11-25-22",
+     "no": 22,
+     "desc": "Replace escape ropes",
+     "type": "remove_install",
+     "pdf_page": 8,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 140
+    }
+   ]
+  },
+  {
+   "code": "26-00",
+   "name": "Fire protection",
+   "order": 15,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-26-01",
+     "no": 1,
+     "desc": "Check engine fire bottle contents",
+     "type": "inspect",
+     "pdf_page": 8,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 142
+    },
+    {
+     "id": "B11-26-02",
+     "no": 2,
+     "desc": "Check/test operation of fire/smoke detection and warning system",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 143
+    },
+    {
+     "id": "B11-26-03",
+     "no": 3,
+     "desc": "Check cabin fire extinguisher contents",
+     "type": "inspect",
+     "pdf_page": 8,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 144
+    },
+    {
+     "id": "B11-26-04",
+     "no": 4,
+     "desc": "Check lavatory smoke detector system",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 145
+    },
+    {
+     "id": "B11-26-05",
+     "no": 5,
+     "desc": "Install new fire bottle",
+     "type": "remove_install",
+     "pdf_page": 8,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 146
+    },
+    {
+     "id": "B11-26-06",
+     "no": 6,
+     "desc": "Replace fire bottle squib",
+     "type": "remove_install",
+     "pdf_page": 8,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 147
+    },
+    {
+     "id": "B11-26-07",
+     "no": 7,
+     "desc": "Inspect engine fire wire detection systems",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 148
+    },
+    {
+     "id": "B11-26-08",
+     "no": 8,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 8,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 149
+    }
+   ]
+  },
+  {
+   "code": "27-00",
+   "name": "Flight Controls",
+   "order": 16,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-27-01",
+     "no": 1,
+     "desc": "Perform flaps & slats operation",
+     "type": "ground",
+     "pdf_page": 8,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 151
+    },
+    {
+     "id": "B11-27-02",
+     "no": 2,
+     "desc": "Perform THS operation manually",
+     "type": "ground",
+     "pdf_page": 8,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 152
+    },
+    {
+     "id": "B11-27-03",
+     "no": 3,
+     "desc": "Functionally test the primary flight controls",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 153
+    },
+    {
+     "id": "B11-27-04",
+     "no": 4,
+     "desc": "Functionally test the flap system",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 154
+    },
+    {
+     "id": "B11-27-05",
+     "no": 5,
+     "desc": "Functionally test the side stick/control column assembly",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 155
+    },
+    {
+     "id": "B11-27-06",
+     "no": 6,
+     "desc": "Functionally test of the THS",
+     "type": "test_adjust",
+     "pdf_page": 8,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 156
+    },
+    {
+     "id": "B11-27-07",
+     "no": 7,
+     "desc": "Inspect primary flight controls and related components i.a.w. AMM",
+     "type": "inspect",
+     "pdf_page": 9,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 157
+    },
+    {
+     "id": "B11-27-08",
+     "no": 8,
+     "desc": "Replace aileron/ elevator/rudder",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 158
+    },
+    {
+     "id": "B11-27-09",
+     "no": 9,
+     "desc": "Replace horizontal/ vertical stabilizer",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 159
+    },
+    {
+     "id": "B11-27-10",
+     "no": 10,
+     "desc": "Replace slats/ flaps",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 160
+    },
+    {
+     "id": "B11-27-11",
+     "no": 11,
+     "desc": "Replace hydraulically powered flight control unit",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 161
+    },
+    {
+     "id": "B11-27-12",
+     "no": 12,
+     "desc": "Replace spoiler/ air brake",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 162
+    },
+    {
+     "id": "B11-27-13",
+     "no": 13,
+     "desc": "Replace tab",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 163
+    },
+    {
+     "id": "B11-27-14",
+     "no": 14,
+     "desc": "Adjust tab",
+     "type": "test_adjust",
+     "pdf_page": 9,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 164
+    },
+    {
+     "id": "B11-27-15",
+     "no": 15,
+     "desc": "Rig primary flight controls",
+     "type": "test_adjust",
+     "pdf_page": 9,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 165
+    },
+    {
+     "id": "B11-27-16",
+     "no": 16,
+     "desc": "Adjust control cable tension",
+     "type": "test_adjust",
+     "pdf_page": 9,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 166
+    },
+    {
+     "id": "B11-27-17",
+     "no": 17,
+     "desc": "Install control cable and fittings",
+     "type": "repair_mel",
+     "pdf_page": 9,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 167
+    },
+    {
+     "id": "B11-27-18",
+     "no": 18,
+     "desc": "De-activate/re-activate the aileron/elevator/rudder servo control",
+     "type": "repair_mel",
+     "pdf_page": 9,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 168
+    },
+    {
+     "id": "B11-27-19",
+     "no": 19,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 9,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 169
+    }
+   ]
+  },
+  {
+   "code": "28-00",
+   "name": "Fuel",
+   "order": 17,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-28-01",
+     "no": 1,
+     "desc": "Remove/ install fuel pipes",
+     "type": "remove_install",
+     "pdf_page": 9,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 171
+    },
+    {
+     "id": "B11-28-02",
+     "no": 2,
+     "desc": "Perform fuel leak test from the tank",
+     "type": "inspect",
+     "pdf_page": 9,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 172
+    },
+    {
+     "id": "B11-28-03",
+     "no": 3,
+     "desc": "Inspect the tank venting system",
+     "type": "inspect",
+     "pdf_page": 9,
+     "pdf_y_center": 482.05,
+     "xlsx_row": 173
+    },
+    {
+     "id": "B11-28-04",
+     "no": 4,
+     "desc": "De-activate/ re-activate fuel tank",
+     "type": "repair_mel",
+     "pdf_page": 9,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 174
+    },
+    {
+     "id": "B11-28-05",
+     "no": 5,
+     "desc": "Functionally check the engine fuel pump system",
+     "type": "test_adjust",
+     "pdf_page": 9,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 175
+    },
+    {
+     "id": "B11-28-06",
+     "no": 6,
+     "desc": "Carry out tank to tank fuel transfer",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 176
+    },
+    {
+     "id": "B11-28-07",
+     "no": 7,
+     "desc": "Functionally check crossfeed system",
+     "type": "test_adjust",
+     "pdf_page": 10,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 177
+    },
+    {
+     "id": "B11-28-08",
+     "no": 8,
+     "desc": "Functionally test the APU fuel pump system",
+     "type": "test_adjust",
+     "pdf_page": 10,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 178
+    },
+    {
+     "id": "B11-28-09",
+     "no": 9,
+     "desc": "Drain water from the tank",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 179
+    },
+    {
+     "id": "B11-28-10",
+     "no": 10,
+     "desc": "Replace booster pump",
+     "type": "remove_install",
+     "pdf_page": 10,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 180
+    },
+    {
+     "id": "B11-28-11",
+     "no": 11,
+     "desc": "Replace refuel/defuel valve",
+     "type": "remove_install",
+     "pdf_page": 10,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 181
+    },
+    {
+     "id": "B11-28-12",
+     "no": 12,
+     "desc": "Replace magnetic fuel level indicators",
+     "type": "remove_install",
+     "pdf_page": 10,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 182
+    },
+    {
+     "id": "B11-28-13",
+     "no": 13,
+     "desc": "Replace water drain valve",
+     "type": "remove_install",
+     "pdf_page": 10,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 183
+    },
+    {
+     "id": "B11-28-14",
+     "no": 14,
+     "desc": "De-activate/re-activate the fuel valve ( refuel/ defuel, X-feed)",
+     "type": "repair_mel",
+     "pdf_page": 10,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 184
+    },
+    {
+     "id": "B11-28-15",
+     "no": 15,
+     "desc": "Check/calculate fuel contents manually",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 185
+    },
+    {
+     "id": "B11-28-16",
+     "no": 16,
+     "desc": "Check calibration of fuel quantity gauges",
+     "type": "inspect",
+     "pdf_page": 10,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 186
+    },
+    {
+     "id": "B11-28-17",
+     "no": 17,
+     "desc": "Functionally check operation of the refuel/ defuel valves",
+     "type": "test_adjust",
+     "pdf_page": 10,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 187
+    },
+    {
+     "id": "B11-28-18",
+     "no": 18,
+     "desc": "Functionally check operation of fuel dump/jettison system",
+     "type": "test_adjust",
+     "pdf_page": 10,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 188
+    },
+    {
+     "id": "B11-28-19",
+     "no": 19,
+     "desc": "Defuel manually",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 428.98,
+     "xlsx_row": 189
+    },
+    {
+     "id": "B11-28-20",
+     "no": 20,
+     "desc": "Refuel manually",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 450.25,
+     "xlsx_row": 190
+    },
+    {
+     "id": "B11-28-21",
+     "no": 21,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 10,
+     "pdf_y_center": 471.49,
+     "xlsx_row": 191
+    }
+   ]
+  },
+  {
+   "code": "29-00",
+   "name": "Hydraulics",
+   "order": 18,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-29-01",
+     "no": 1,
+     "desc": "Pressurize/depressurize the hydraulic reservoir",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 193
+    },
+    {
+     "id": "B11-29-02",
+     "no": 2,
+     "desc": "Perform pressurisation/depressurisation of the hydraulic system normal and auxiliary",
+     "type": "ground",
+     "pdf_page": 10,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 194
+    },
+    {
+     "id": "B11-29-03",
+     "no": 3,
+     "desc": "Remove/fix hydraulic line",
+     "type": "remove_install",
+     "pdf_page": 11,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 195
+    },
+    {
+     "id": "B11-29-04",
+     "no": 4,
+     "desc": "Check indicating systems",
+     "type": "inspect",
+     "pdf_page": 11,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 196
+    },
+    {
+     "id": "B11-29-05",
+     "no": 5,
+     "desc": "Check filter clog indicators",
+     "type": "inspect",
+     "pdf_page": 11,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 197
+    },
+    {
+     "id": "B11-29-06",
+     "no": 6,
+     "desc": "Remove and check case drain filter",
+     "type": "remove_install",
+     "pdf_page": 11,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 198
+    },
+    {
+     "id": "B11-29-07",
+     "no": 7,
+     "desc": "Replace filter",
+     "type": "remove_install",
+     "pdf_page": 11,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 199
+    },
+    {
+     "id": "B11-29-08",
+     "no": 8,
+     "desc": "Replace engine-driven pump",
+     "type": "remove_install",
+     "pdf_page": 11,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 200
+    },
+    {
+     "id": "B11-29-09",
+     "no": 9,
+     "desc": "Replace auxiliary pump (electrical, hydraulical or air operated)",
+     "type": "remove_install",
+     "pdf_page": 11,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 201
+    },
+    {
+     "id": "B11-29-10",
+     "no": 10,
+     "desc": "Inspect accumulator internal leakage",
+     "type": "inspect",
+     "pdf_page": 11,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 202
+    },
+    {
+     "id": "B11-29-11",
+     "no": 11,
+     "desc": "Replace check valve/ restrictor",
+     "type": "remove_install",
+     "pdf_page": 11,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 203
+    },
+    {
+     "id": "B11-29-12",
+     "no": 12,
+     "desc": "Functionally check operation of fire shut off valve",
+     "type": "test_adjust",
+     "pdf_page": 11,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 204
+    },
+    {
+     "id": "B11-29-13",
+     "no": 13,
+     "desc": "Perform operational check of emergency power source",
+     "type": "test_adjust",
+     "pdf_page": 11,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 205
+    },
+    {
+     "id": "B11-29-14",
+     "no": 14,
+     "desc": "Perform sampling of hydraulic system fluid",
+     "type": "ground",
+     "pdf_page": 11,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 206
+    },
+    {
+     "id": "B11-29-15",
+     "no": 15,
+     "desc": "Perform bleeding by system operating",
+     "type": "ground",
+     "pdf_page": 11,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 207
+    },
+    {
+     "id": "B11-29-16",
+     "no": 16,
+     "desc": "Perform flushing of the reservoir/system",
+     "type": "ground",
+     "pdf_page": 11,
+     "pdf_y_center": 428.98,
+     "xlsx_row": 208
+    },
+    {
+     "id": "B11-29-17",
+     "no": 17,
+     "desc": "Perform pressurization of the system with hydraulic ground cart",
+     "type": "ground",
+     "pdf_page": 11,
+     "pdf_y_center": 450.25,
+     "xlsx_row": 209
+    },
+    {
+     "id": "B11-29-18",
+     "no": 18,
+     "desc": "Inspect external leakage",
+     "type": "inspect",
+     "pdf_page": 11,
+     "pdf_y_center": 471.49,
+     "xlsx_row": 210
+    },
+    {
+     "id": "B11-29-19",
+     "no": 19,
+     "desc": "Inspect internal leakage",
+     "type": "inspect",
+     "pdf_page": 11,
+     "pdf_y_center": 492.73,
+     "xlsx_row": 211
+    },
+    {
+     "id": "B11-29-20",
+     "no": 20,
+     "desc": "Be part of internal hydraulic leakage test team",
+     "type": "inspect",
+     "pdf_page": 11,
+     "pdf_y_center": 513.97,
+     "xlsx_row": 212
+    },
+    {
+     "id": "B11-29-21",
+     "no": 21,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 12,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 213
+    }
+   ]
+  },
+  {
+   "code": "30-00",
+   "name": "Ice and rain protection",
+   "order": 19,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-30-01",
+     "no": 1,
+     "desc": "Replace anti-ice/de-ice valve",
+     "type": "remove_install",
+     "pdf_page": 12,
+     "pdf_y_center": 184.61,
+     "xlsx_row": 215
+    },
+    {
+     "id": "B11-30-02",
+     "no": 2,
+     "desc": "Replace wiper motor",
+     "type": "remove_install",
+     "pdf_page": 12,
+     "pdf_y_center": 205.88,
+     "xlsx_row": 216
+    },
+    {
+     "id": "B11-30-03",
+     "no": 3,
+     "desc": "Functionally test of the pitot-probe ice protection system",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 217
+    },
+    {
+     "id": "B11-30-04",
+     "no": 4,
+     "desc": "Functionally test of the TAT ice protection system",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 218
+    },
+    {
+     "id": "B11-30-05",
+     "no": 5,
+     "desc": "Functionally test of the wing ice protection system",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 219
+    },
+    {
+     "id": "B11-30-06",
+     "no": 6,
+     "desc": "Assistance to the operational test of the engine air-intake ice protection (with engines operating)",
+     "type": "inspect",
+     "pdf_page": 12,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 220
+    },
+    {
+     "id": "B11-30-07",
+     "no": 7,
+     "desc": "Check drain mast heating system",
+     "type": "inspect",
+     "pdf_page": 12,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 221
+    },
+    {
+     "id": "B11-30-08",
+     "no": 8,
+     "desc": "Functionally test of cockpit windows heating system",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 222
+    },
+    {
+     "id": "B11-30-09",
+     "no": 9,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 12,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 223
+    }
+   ]
+  },
+  {
+   "code": "31-00",
+   "name": "Indicating/recording systems",
+   "order": 20,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-31-01",
+     "no": 1,
+     "desc": "Replace flight data recorder",
+     "type": "remove_install",
+     "pdf_page": 12,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 225
+    },
+    {
+     "id": "B11-31-02",
+     "no": 2,
+     "desc": "Replace clock",
+     "type": "remove_install",
+     "pdf_page": 12,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 226
+    },
+    {
+     "id": "B11-31-03",
+     "no": 3,
+     "desc": "Adjust clock",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 227
+    },
+    {
+     "id": "B11-31-04",
+     "no": 4,
+     "desc": "Perform FDR/DFDR data retrieval",
+     "type": "ground",
+     "pdf_page": 12,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 228
+    },
+    {
+     "id": "B11-31-05",
+     "no": 5,
+     "desc": "Functionally check underwater locator beacon",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 229
+    },
+    {
+     "id": "B11-31-06",
+     "no": 6,
+     "desc": "Functionally check take off/ landing warning system",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 230
+    },
+    {
+     "id": "B11-31-07",
+     "no": 7,
+     "desc": "Functionally check aural warning system",
+     "type": "test_adjust",
+     "pdf_page": 12,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 231
+    },
+    {
+     "id": "B11-31-08",
+     "no": 8,
+     "desc": "Inspect for HIRF requirements",
+     "type": "inspect",
+     "pdf_page": 13,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 232
+    },
+    {
+     "id": "B11-31-09",
+     "no": 9,
+     "desc": "Start/stop EIS procedure",
+     "type": "ground",
+     "pdf_page": 13,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 233
+    },
+    {
+     "id": "B11-31-10",
+     "no": 10,
+     "desc": "Bite test of the CFDIU/CMS",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 234
+    },
+    {
+     "id": "B11-31-11",
+     "no": 11,
+     "desc": "Bite test of the ECAM/EICAS",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 235
+    },
+    {
+     "id": "B11-31-12",
+     "no": 12,
+     "desc": "Ground scanning of the central warning system",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 236
+    },
+    {
+     "id": "B11-31-13",
+     "no": 13,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 13,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 237
+    }
+   ]
+  },
+  {
+   "code": "32-00",
+   "name": "Landing Gear",
+   "order": 21,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-32-01",
+     "no": 1,
+     "desc": "Perform operational test of the landing gear & doors",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 239
+    },
+    {
+     "id": "B11-32-02",
+     "no": 2,
+     "desc": "Perform gear retraction/simulation.",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 240
+    },
+    {
+     "id": "B11-32-03",
+     "no": 3,
+     "desc": "Functionally check/test landing gear emergency extension",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 241
+    },
+    {
+     "id": "B11-32-04",
+     "no": 4,
+     "desc": "Replace gear retraction actuator",
+     "type": "remove_install",
+     "pdf_page": 13,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 242
+    },
+    {
+     "id": "B11-32-05",
+     "no": 5,
+     "desc": "Replace uplock/downlock assembly",
+     "type": "remove_install",
+     "pdf_page": 13,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 243
+    },
+    {
+     "id": "B11-32-06",
+     "no": 6,
+     "desc": "Change bungees.",
+     "type": "remove_install",
+     "pdf_page": 13,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 244
+    },
+    {
+     "id": "B11-32-07",
+     "no": 7,
+     "desc": "Adjust micro switch",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 245
+    },
+    {
+     "id": "B11-32-08",
+     "no": 8,
+     "desc": "Adjust proximity sensor",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 246
+    },
+    {
+     "id": "B11-32-09",
+     "no": 9,
+     "desc": "Replace shock strut seals",
+     "type": "ground",
+     "pdf_page": 13,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 247
+    },
+    {
+     "id": "B11-32-10",
+     "no": 10,
+     "desc": "Perform servicing to the shock strut",
+     "type": "ground",
+     "pdf_page": 13,
+     "pdf_y_center": 482.05,
+     "xlsx_row": 248
+    },
+    {
+     "id": "B11-32-11",
+     "no": 11,
+     "desc": "Check/service truck tilt actuator/pitch damper",
+     "type": "ground",
+     "pdf_page": 13,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 249
+    },
+    {
+     "id": "B11-32-12",
+     "no": 12,
+     "desc": "Test/replace shimmy damper",
+     "type": "test_adjust",
+     "pdf_page": 13,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 250
+    },
+    {
+     "id": "B11-32-13",
+     "no": 13,
+     "desc": "Rig nose wheel steering",
+     "type": "inspect",
+     "pdf_page": 14,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 251
+    },
+    {
+     "id": "B11-32-14",
+     "no": 14,
+     "desc": "Functionally test of the nose wheel steering system",
+     "type": "test_adjust",
+     "pdf_page": 14,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 252
+    },
+    {
+     "id": "B11-32-15",
+     "no": 15,
+     "desc": "Replace main/nose wheel",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 253
+    },
+    {
+     "id": "B11-32-16",
+     "no": 16,
+     "desc": "Replace brake unit",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 254
+    },
+    {
+     "id": "B11-32-17",
+     "no": 17,
+     "desc": "De-activate brake unit",
+     "type": "repair_mel",
+     "pdf_page": 14,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 255
+    },
+    {
+     "id": "B11-32-18",
+     "no": 18,
+     "desc": "Replace brake control/metering valve",
+     "type": "ground",
+     "pdf_page": 14,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 256
+    },
+    {
+     "id": "B11-32-19",
+     "no": 19,
+     "desc": "Bleed brakes",
+     "type": "ground",
+     "pdf_page": 14,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 257
+    },
+    {
+     "id": "B11-32-20",
+     "no": 20,
+     "desc": "Reset fuse",
+     "type": "ground",
+     "pdf_page": 14,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 258
+    },
+    {
+     "id": "B11-32-21",
+     "no": 21,
+     "desc": "Replace brake fan",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 259
+    },
+    {
+     "id": "B11-32-22",
+     "no": 22,
+     "desc": "Test anti skid unit",
+     "type": "test_adjust",
+     "pdf_page": 14,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 260
+    },
+    {
+     "id": "B11-32-23",
+     "no": 23,
+     "desc": "Test auto-brake system",
+     "type": "test_adjust",
+     "pdf_page": 14,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 261
+    },
+    {
+     "id": "B11-32-24",
+     "no": 24,
+     "desc": "Replace anti-skid valve",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 262
+    },
+    {
+     "id": "B11-32-25",
+     "no": 25,
+     "desc": "Change the air-ground sensing system configuration ground to air",
+     "type": "test_adjust",
+     "pdf_page": 14,
+     "pdf_y_center": 407.74,
+     "xlsx_row": 263
+    },
+    {
+     "id": "B11-32-26",
+     "no": 26,
+     "desc": "Check/ replace tail skid cartridge",
+     "type": "ground",
+     "pdf_page": 14,
+     "pdf_y_center": 428.98,
+     "xlsx_row": 264
+    },
+    {
+     "id": "B11-32-27",
+     "no": 27,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 14,
+     "pdf_y_center": 450.25,
+     "xlsx_row": 265
+    }
+   ]
+  },
+  {
+   "code": "33-00",
+   "name": "Lights",
+   "order": 22,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-33-01",
+     "no": 1,
+     "desc": "Replace rotating beacon",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 482.05,
+     "xlsx_row": 267
+    },
+    {
+     "id": "B11-33-02",
+     "no": 2,
+     "desc": "Replace landing lights",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 268
+    },
+    {
+     "id": "B11-33-03",
+     "no": 3,
+     "desc": "Replace navigation lights",
+     "type": "remove_install",
+     "pdf_page": 14,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 269
+    },
+    {
+     "id": "B11-33-04",
+     "no": 4,
+     "desc": "Replace cabin interior lights",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 270
+    },
+    {
+     "id": "B11-33-05",
+     "no": 5,
+     "desc": "Replace wing/engine scan lights (ice inspection lights)",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 271
+    },
+    {
+     "id": "B11-33-06",
+     "no": 6,
+     "desc": "Replace logo lights",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 272
+    },
+    {
+     "id": "B11-33-07",
+     "no": 7,
+     "desc": "Replace emergency lighting system battery",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 273
+    },
+    {
+     "id": "B11-33-08",
+     "no": 8,
+     "desc": "Perform emergency lighting system checks",
+     "type": "inspect",
+     "pdf_page": 15,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 274
+    },
+    {
+     "id": "B11-33-09",
+     "no": 9,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 15,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 275
+    }
+   ]
+  },
+  {
+   "code": "34-00",
+   "name": "Navigation",
+   "order": 23,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-34-01",
+     "no": 1,
+     "desc": "Check navigation instruments in the flight compartment",
+     "type": "inspect",
+     "pdf_page": 15,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 277
+    },
+    {
+     "id": "B11-34-02",
+     "no": 2,
+     "desc": "Replace airspeed indicator",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 278
+    },
+    {
+     "id": "B11-34-03",
+     "no": 3,
+     "desc": "Replace electrical (barometric) altimeter",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 279
+    },
+    {
+     "id": "B11-34-04",
+     "no": 4,
+     "desc": "Replace radio altimeter",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 280
+    },
+    {
+     "id": "B11-34-05",
+     "no": 5,
+     "desc": "Replace the standby altitude reference system indicator",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 281
+    },
+    {
+     "id": "B11-34-06",
+     "no": 6,
+     "desc": "Replace VOR unit",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 282
+    },
+    {
+     "id": "B11-34-07",
+     "no": 7,
+     "desc": "Replace IRU/ADIRU",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 283
+    },
+    {
+     "id": "B11-34-08",
+     "no": 8,
+     "desc": "Align IRS System",
+     "type": "test_adjust",
+     "pdf_page": 15,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 284
+    },
+    {
+     "id": "B11-34-09",
+     "no": 9,
+     "desc": "Update flight management system database",
+     "type": "ground",
+     "pdf_page": 15,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 285
+    }
+   ]
+  },
+  {
+   "code": "35-00",
+   "name": "Oxygen",
+   "order": 24,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-35-01",
+     "no": 1,
+     "desc": "Inspect on-board oxygen equipment",
+     "type": "inspect",
+     "pdf_page": 15,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 287
+    },
+    {
+     "id": "B11-35-02",
+     "no": 2,
+     "desc": "Replace crew oxygen cylinder",
+     "type": "remove_install",
+     "pdf_page": 15,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 288
+    },
+    {
+     "id": "B11-35-03",
+     "no": 3,
+     "desc": "Replace regulator",
+     "type": "remove_install",
+     "pdf_page": 16,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 289
+    },
+    {
+     "id": "B11-35-04",
+     "no": 4,
+     "desc": "Inspect/install green disk",
+     "type": "inspect",
+     "pdf_page": 16,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 290
+    },
+    {
+     "id": "B11-35-05",
+     "no": 5,
+     "desc": "Perform leak test for oxygen lines",
+     "type": "inspect",
+     "pdf_page": 16,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 291
+    },
+    {
+     "id": "B11-35-06",
+     "no": 6,
+     "desc": "Functionally test crew oxygen system",
+     "type": "test_adjust",
+     "pdf_page": 16,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 292
+    },
+    {
+     "id": "B11-35-07",
+     "no": 7,
+     "desc": "Assess oxygen cylinder low pressure for flight",
+     "type": "repair_mel",
+     "pdf_page": 16,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 293
+    },
+    {
+     "id": "B11-35-08",
+     "no": 8,
+     "desc": "Functionally test the crew oxygen mask",
+     "type": "test_adjust",
+     "pdf_page": 16,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 294
+    },
+    {
+     "id": "B11-35-09",
+     "no": 9,
+     "desc": "Perform pax oxygen system deployment check",
+     "type": "test_adjust",
+     "pdf_page": 16,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 295
+    },
+    {
+     "id": "B11-35-10",
+     "no": 10,
+     "desc": "Replace pax oxygen generator",
+     "type": "remove_install",
+     "pdf_page": 16,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 296
+    },
+    {
+     "id": "B11-35-11",
+     "no": 11,
+     "desc": "Restowe the pax oxygen system masks",
+     "type": "ground",
+     "pdf_page": 16,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 297
+    },
+    {
+     "id": "B11-35-12",
+     "no": 12,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 16,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 298
+    }
+   ]
+  },
+  {
+   "code": "36-00",
+   "name": "Pneumatic systems",
+   "order": 25,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-36-01",
+     "no": 1,
+     "desc": "Replace precooler",
+     "type": "remove_install",
+     "pdf_page": 16,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 300
+    },
+    {
+     "id": "B11-36-02",
+     "no": 2,
+     "desc": "Replace precooler valve",
+     "type": "remove_install",
+     "pdf_page": 16,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 301
+    },
+    {
+     "id": "B11-36-03",
+     "no": 3,
+     "desc": "Perform operation check of air temperature switch",
+     "type": "test_adjust",
+     "pdf_page": 16,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 302
+    },
+    {
+     "id": "B11-36-04",
+     "no": 4,
+     "desc": "Perform operation check of air temperature sensor",
+     "type": "test_adjust",
+     "pdf_page": 16,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 303
+    },
+    {
+     "id": "B11-36-05",
+     "no": 5,
+     "desc": "Replace air shut off/bleed/pressure regulating valve",
+     "type": "remove_install",
+     "pdf_page": 16,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 304
+    },
+    {
+     "id": "B11-36-06",
+     "no": 6,
+     "desc": "De-activate/re-activate bleed/pressure regulating valve",
+     "type": "repair_mel",
+     "pdf_page": 16,
+     "pdf_y_center": 482.05,
+     "xlsx_row": 305
+    },
+    {
+     "id": "B11-36-07",
+     "no": 7,
+     "desc": "Replace HP and regulator valve",
+     "type": "remove_install",
+     "pdf_page": 16,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 306
+    },
+    {
+     "id": "B11-36-08",
+     "no": 8,
+     "desc": "Connect HP ground cart",
+     "type": "ground",
+     "pdf_page": 16,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 307
+    },
+    {
+     "id": "B11-36-09",
+     "no": 9,
+     "desc": "Check pneumatic system pressure",
+     "type": "inspect",
+     "pdf_page": 17,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 308
+    },
+    {
+     "id": "B11-36-10",
+     "no": 10,
+     "desc": "Functionally test the crossfeed system operation",
+     "type": "test_adjust",
+     "pdf_page": 17,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 309
+    },
+    {
+     "id": "B11-36-11",
+     "no": 11,
+     "desc": "Check/test leak detection system",
+     "type": "inspect",
+     "pdf_page": 17,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 310
+    },
+    {
+     "id": "B11-36-12",
+     "no": 12,
+     "desc": "Replace air filter",
+     "type": "remove_install",
+     "pdf_page": 17,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 311
+    },
+    {
+     "id": "B11-36-13",
+     "no": 13,
+     "desc": "Check for leaks",
+     "type": "inspect",
+     "pdf_page": 17,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 312
+    },
+    {
+     "id": "B11-36-14",
+     "no": 14,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 17,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 313
+    }
+   ]
+  },
+  {
+   "code": "38-00",
+   "name": "Water/Waste",
+   "order": 26,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-38-01",
+     "no": 1,
+     "desc": "Pressurize water tank manually",
+     "type": "ground",
+     "pdf_page": 17,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 315
+    },
+    {
+     "id": "B11-38-02",
+     "no": 2,
+     "desc": "Replace water tank filter",
+     "type": "remove_install",
+     "pdf_page": 17,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 316
+    },
+    {
+     "id": "B11-38-03",
+     "no": 3,
+     "desc": "Perform water heater reset/functional check",
+     "type": "ground",
+     "pdf_page": 17,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 317
+    },
+    {
+     "id": "B11-38-04",
+     "no": 4,
+     "desc": "Disinfect the water tank and distribution system",
+     "type": "ground",
+     "pdf_page": 17,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 318
+    },
+    {
+     "id": "B11-38-05",
+     "no": 5,
+     "desc": "Drain the water system",
+     "type": "ground",
+     "pdf_page": 17,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 319
+    },
+    {
+     "id": "B11-38-06",
+     "no": 6,
+     "desc": "Replace tap",
+     "type": "remove_install",
+     "pdf_page": 17,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 320
+    },
+    {
+     "id": "B11-38-07",
+     "no": 7,
+     "desc": "Functionally check the door sill drain system",
+     "type": "inspect",
+     "pdf_page": 17,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 321
+    },
+    {
+     "id": "B11-38-08",
+     "no": 8,
+     "desc": "Functionally check the sink drain system",
+     "type": "inspect",
+     "pdf_page": 17,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 322
+    },
+    {
+     "id": "B11-38-09",
+     "no": 9,
+     "desc": "Clean/flush the waste tank",
+     "type": "ground",
+     "pdf_page": 17,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 323
+    },
+    {
+     "id": "B11-38-10",
+     "no": 10,
+     "desc": "Replace waste drain valve",
+     "type": "remove_install",
+     "pdf_page": 17,
+     "pdf_y_center": 482.05,
+     "xlsx_row": 324
+    },
+    {
+     "id": "B11-38-11",
+     "no": 11,
+     "desc": "Replace toilet flush pump",
+     "type": "remove_install",
+     "pdf_page": 17,
+     "pdf_y_center": 503.29,
+     "xlsx_row": 325
+    },
+    {
+     "id": "B11-38-12",
+     "no": 12,
+     "desc": "Perform vacuum toilet system lines cleaning",
+     "type": "ground",
+     "pdf_page": 17,
+     "pdf_y_center": 524.53,
+     "xlsx_row": 326
+    },
+    {
+     "id": "B11-38-13",
+     "no": 13,
+     "desc": "Functionally check the vacuum toilet system operation",
+     "type": "test_adjust",
+     "pdf_page": 18,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 327
+    },
+    {
+     "id": "B11-38-14",
+     "no": 14,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 18,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 328
+    }
+   ]
+  },
+  {
+   "code": "45-00",
+   "name": "Central Maintenance System",
+   "order": 27,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-45-01",
+     "no": 1,
+     "desc": "Retrieve data from central maintenance unit (CMU)",
+     "type": "ground",
+     "pdf_page": 18,
+     "pdf_y_center": 205.88,
+     "xlsx_row": 330
+    },
+    {
+     "id": "B11-45-02",
+     "no": 2,
+     "desc": "Replace CMU",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 331
+    },
+    {
+     "id": "B11-45-03",
+     "no": 3,
+     "desc": "Print out last leg report",
+     "type": "ground",
+     "pdf_page": 18,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 332
+    },
+    {
+     "id": "B11-45-04",
+     "no": 4,
+     "desc": "Perform system check other than central maintenance system",
+     "type": "inspect",
+     "pdf_page": 18,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 333
+    }
+   ]
+  },
+  {
+   "code": "47-00",
+   "name": "Inert Gas System",
+   "order": 28,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-47-01",
+     "no": 1,
+     "desc": "Functionaly check nitrogen generation system",
+     "type": "test_adjust",
+     "pdf_page": 18,
+     "pdf_y_center": 301.4,
+     "xlsx_row": 335
+    },
+    {
+     "id": "B11-47-02",
+     "no": 2,
+     "desc": "Inpect leak check of the nitrogen generation system",
+     "type": "inspect",
+     "pdf_page": 18,
+     "pdf_y_center": 322.66,
+     "xlsx_row": 336
+    },
+    {
+     "id": "B11-47-03",
+     "no": 3,
+     "desc": "Replace air separation module",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 343.9,
+     "xlsx_row": 337
+    },
+    {
+     "id": "B11-47-04",
+     "no": 4,
+     "desc": "Remove/ install drain cap",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 365.14,
+     "xlsx_row": 338
+    }
+   ]
+  },
+  {
+   "code": "49-00",
+   "name": "APU",
+   "order": 29,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-49-01",
+     "no": 1,
+     "desc": "Start and shut-down the APU",
+     "type": "ground",
+     "pdf_page": 18,
+     "pdf_y_center": 396.94,
+     "xlsx_row": 340
+    },
+    {
+     "id": "B11-49-02",
+     "no": 2,
+     "desc": "Remove/install the APU",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 418.18,
+     "xlsx_row": 341
+    },
+    {
+     "id": "B11-49-03",
+     "no": 3,
+     "desc": "Remove/install the inlet guide-vane actuator",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 439.45,
+     "xlsx_row": 342
+    },
+    {
+     "id": "B11-49-04",
+     "no": 4,
+     "desc": "Functionally test the APU emergency shut-down",
+     "type": "test_adjust",
+     "pdf_page": 18,
+     "pdf_y_center": 460.69,
+     "xlsx_row": 343
+    },
+    {
+     "id": "B11-49-05",
+     "no": 5,
+     "desc": "Functionally test of the APU operation",
+     "type": "test_adjust",
+     "pdf_page": 18,
+     "pdf_y_center": 481.93,
+     "xlsx_row": 344
+    },
+    {
+     "id": "B11-49-06",
+     "no": 6,
+     "desc": "Replace starter/generator of the APU",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 503.17,
+     "xlsx_row": 345
+    },
+    {
+     "id": "B11-49-07",
+     "no": 7,
+     "desc": "Replace speed sensor",
+     "type": "remove_install",
+     "pdf_page": 18,
+     "pdf_y_center": 524.41,
+     "xlsx_row": 346
+    },
+    {
+     "id": "B11-49-08",
+     "no": 8,
+     "desc": "Replace APU generator control unit",
+     "type": "remove_install",
+     "pdf_page": 19,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 347
+    },
+    {
+     "id": "B11-49-09",
+     "no": 9,
+     "desc": "Functionally check the fuel/oil solenoid",
+     "type": "test_adjust",
+     "pdf_page": 19,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 348
+    },
+    {
+     "id": "B11-49-10",
+     "no": 10,
+     "desc": "Replace filter(s) of APU",
+     "type": "remove_install",
+     "pdf_page": 19,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 349
+    },
+    {
+     "id": "B11-49-11",
+     "no": 11,
+     "desc": "Trouble shoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 19,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 350
+    }
+   ]
+  },
+  {
+   "code": "51-00",
+   "name": "Structures",
+   "order": 30,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-51-01",
+     "no": 1,
+     "desc": "Assess any damage on metallic materials (dent/ gouge/ scratch/ crack)",
+     "type": "inspect",
+     "pdf_page": 19,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 352
+    },
+    {
+     "id": "B11-51-02",
+     "no": 2,
+     "desc": "Asses any damage on composite materials (delamination/ disbonding etc.)",
+     "type": "inspect",
+     "pdf_page": 19,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 353
+    },
+    {
+     "id": "B11-51-03",
+     "no": 3,
+     "desc": "Perform tap test",
+     "type": "inspect",
+     "pdf_page": 19,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 354
+    },
+    {
+     "id": "B11-51-04",
+     "no": 4,
+     "desc": "Treat corrosion",
+     "type": "troubleshoot",
+     "pdf_page": 19,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 355
+    },
+    {
+     "id": "B11-51-05",
+     "no": 5,
+     "desc": "Apply protective treatment",
+     "type": "ground",
+     "pdf_page": 19,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 356
+    }
+   ]
+  },
+  {
+   "code": "52-00",
+   "name": "Doors",
+   "order": 31,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-52-01",
+     "no": 1,
+     "desc": "Inspect passenger cabin door i.a.w. AMM",
+     "type": "inspect",
+     "pdf_page": 19,
+     "pdf_y_center": 365.14,
+     "xlsx_row": 358
+    },
+    {
+     "id": "B11-52-02",
+     "no": 2,
+     "desc": "Rig locking mechanism of passenger cabin door",
+     "type": "test_adjust",
+     "pdf_page": 19,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 359
+    },
+    {
+     "id": "B11-52-03",
+     "no": 3,
+     "desc": "Adjust locking mechanism/ hinges of passenger cabin door",
+     "type": "test_adjust",
+     "pdf_page": 19,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 360
+    },
+    {
+     "id": "B11-52-04",
+     "no": 4,
+     "desc": "Adjust stop fittings of passenger cabin door",
+     "type": "test_adjust",
+     "pdf_page": 19,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 361
+    },
+    {
+     "id": "B11-52-05",
+     "no": 5,
+     "desc": "Remove/install door seal",
+     "type": "remove_install",
+     "pdf_page": 19,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 362
+    },
+    {
+     "id": "B11-52-06",
+     "no": 6,
+     "desc": "Lubricate passenger cabin door mechanism",
+     "type": "ground",
+     "pdf_page": 19,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 363
+    },
+    {
+     "id": "B11-52-07",
+     "no": 7,
+     "desc": "Functionally test the suspension of the passenger cabin door",
+     "type": "inspect",
+     "pdf_page": 19,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 364
+    },
+    {
+     "id": "B11-52-08",
+     "no": 8,
+     "desc": "Functionally check escape slide system",
+     "type": "inspect",
+     "pdf_page": 19,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 365
+    },
+    {
+     "id": "B11-52-09",
+     "no": 9,
+     "desc": "De-activate the passenger cabin door for flight",
+     "type": "repair_mel",
+     "pdf_page": 20,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 366
+    },
+    {
+     "id": "B11-52-10",
+     "no": 10,
+     "desc": "Check operation of emergency exits",
+     "type": "ground",
+     "pdf_page": 20,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 367
+    },
+    {
+     "id": "B11-52-11",
+     "no": 11,
+     "desc": "Functionally test the door warning system",
+     "type": "test_adjust",
+     "pdf_page": 20,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 368
+    },
+    {
+     "id": "B11-52-12",
+     "no": 12,
+     "desc": "Inspect cargo door i.a.w. AMM",
+     "type": "inspect",
+     "pdf_page": 20,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 369
+    },
+    {
+     "id": "B11-52-13",
+     "no": 13,
+     "desc": "Sling the cargo door",
+     "type": "ground",
+     "pdf_page": 20,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 370
+    },
+    {
+     "id": "B11-52-14",
+     "no": 14,
+     "desc": "Lubricate cargo door mechanism",
+     "type": "ground",
+     "pdf_page": 20,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 371
+    },
+    {
+     "id": "B11-52-15",
+     "no": 15,
+     "desc": "Functionally test the cockpit door electrical locking system",
+     "type": "test_adjust",
+     "pdf_page": 20,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 372
+    },
+    {
+     "id": "B11-52-16",
+     "no": 16,
+     "desc": "Change pasword of the cockpit door electrical locking system",
+     "type": "ground",
+     "pdf_page": 20,
+     "pdf_y_center": 301.52,
+     "xlsx_row": 373
+    },
+    {
+     "id": "B11-52-17",
+     "no": 17,
+     "desc": "Functionally test the cockpit door diffirential pressure unlocking system",
+     "type": "test_adjust",
+     "pdf_page": 20,
+     "pdf_y_center": 322.78,
+     "xlsx_row": 374
+    },
+    {
+     "id": "B11-52-18",
+     "no": 18,
+     "desc": "Functionally test the air stair",
+     "type": "test_adjust",
+     "pdf_page": 20,
+     "pdf_y_center": 344.02,
+     "xlsx_row": 375
+    },
+    {
+     "id": "B11-52-19",
+     "no": 19,
+     "desc": "Close the air stair manually",
+     "type": "ground",
+     "pdf_page": 20,
+     "pdf_y_center": 365.26,
+     "xlsx_row": 376
+    },
+    {
+     "id": "B11-52-20",
+     "no": 20,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 20,
+     "pdf_y_center": 386.5,
+     "xlsx_row": 377
+    }
+   ]
+  },
+  {
+   "code": "53-00",
+   "name": "Fuselage",
+   "order": 32,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-53-01",
+     "no": 1,
+     "desc": "Remove/install radome",
+     "type": "remove_install",
+     "pdf_page": 20,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 379
+    },
+    {
+     "id": "B11-53-02",
+     "no": 2,
+     "desc": "Inspect/ close radome",
+     "type": "inspect",
+     "pdf_page": 20,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 380
+    },
+    {
+     "id": "B11-53-03",
+     "no": 3,
+     "desc": "Remove/install belly fairings",
+     "type": "remove_install",
+     "pdf_page": 20,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 381
+    },
+    {
+     "id": "B11-53-04",
+     "no": 4,
+     "desc": "Check/replace fuselage drain",
+     "type": "inspect",
+     "pdf_page": 20,
+     "pdf_y_center": 482.05,
+     "xlsx_row": 382
+    }
+   ]
+  },
+  {
+   "code": "54-00",
+   "name": "Nacelles/ Pylons",
+   "order": 33,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-54-01",
+     "no": 1,
+     "desc": "Inspect corrosion on pylon",
+     "type": "inspect",
+     "pdf_page": 20,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 384
+    },
+    {
+     "id": "B11-54-02",
+     "no": 2,
+     "desc": "Remove Pylon",
+     "type": "remove_install",
+     "pdf_page": 21,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 385
+    },
+    {
+     "id": "B11-54-03",
+     "no": 3,
+     "desc": "Adjust nacelle cowling latches",
+     "type": "test_adjust",
+     "pdf_page": 21,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 386
+    },
+    {
+     "id": "B11-54-04",
+     "no": 4,
+     "desc": "Replace fan cowlings",
+     "type": "remove_install",
+     "pdf_page": 21,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 387
+    }
+   ]
+  },
+  {
+   "code": "55-00",
+   "name": "Stabilizer",
+   "order": 34,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-55-01",
+     "no": 1,
+     "desc": "Check horizontal stabilizer attachments",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 389
+    },
+    {
+     "id": "B11-55-02",
+     "no": 2,
+     "desc": "Check vertical stabilizer attachments",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 390
+    }
+   ]
+  },
+  {
+   "code": "56-00",
+   "name": "Windows",
+   "order": 35,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-56-01",
+     "no": 1,
+     "desc": "Inspect cockpit windows",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 280.16,
+     "xlsx_row": 392
+    },
+    {
+     "id": "B11-56-02",
+     "no": 2,
+     "desc": "Assess any cockpit window damage (buble, scratch, delamination, discoloration etc.)",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 301.4,
+     "xlsx_row": 393
+    },
+    {
+     "id": "B11-56-03",
+     "no": 3,
+     "desc": "Replace windshield",
+     "type": "remove_install",
+     "pdf_page": 21,
+     "pdf_y_center": 322.66,
+     "xlsx_row": 394
+    },
+    {
+     "id": "B11-56-04",
+     "no": 4,
+     "desc": "Adjust sliding window",
+     "type": "test_adjust",
+     "pdf_page": 21,
+     "pdf_y_center": 343.9,
+     "xlsx_row": 395
+    },
+    {
+     "id": "B11-56-05",
+     "no": 5,
+     "desc": "Inspect passenger cabin windows",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 365.14,
+     "xlsx_row": 396
+    },
+    {
+     "id": "B11-56-06",
+     "no": 6,
+     "desc": "Replace cabin window",
+     "type": "remove_install",
+     "pdf_page": 21,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 397
+    },
+    {
+     "id": "B11-56-07",
+     "no": 7,
+     "desc": "Assess any cabin window damage (tickness, scratch, delamination, crack, nicks etc.)",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 398
+    },
+    {
+     "id": "B11-56-08",
+     "no": 8,
+     "desc": "Inspect door window",
+     "type": "remove_install",
+     "pdf_page": 21,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 399
+    }
+   ]
+  },
+  {
+   "code": "57-00",
+   "name": "Wings",
+   "order": 36,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-57-01",
+     "no": 1,
+     "desc": "Inspect rib",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 460.69,
+     "xlsx_row": 401
+    },
+    {
+     "id": "B11-57-02",
+     "no": 2,
+     "desc": "Inspect stringer",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 481.93,
+     "xlsx_row": 402
+    },
+    {
+     "id": "B11-57-03",
+     "no": 3,
+     "desc": "Inspect spar",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 503.17,
+     "xlsx_row": 403
+    },
+    {
+     "id": "B11-57-04",
+     "no": 4,
+     "desc": "Inspect slats/ flaps",
+     "type": "inspect",
+     "pdf_page": 21,
+     "pdf_y_center": 524.41,
+     "xlsx_row": 404
+    },
+    {
+     "id": "B11-57-05",
+     "no": 5,
+     "desc": "Remove/ install tank manhole cover",
+     "type": "remove_install",
+     "pdf_page": 22,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 405
+    },
+    {
+     "id": "B11-57-06",
+     "no": 6,
+     "desc": "Apply sealant inside the wing",
+     "type": "ground",
+     "pdf_page": 22,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 406
+    }
+   ]
+  },
+  {
+   "code": "71-00",
+   "name": "Power Plant",
+   "order": 37,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-71-01",
+     "no": 1,
+     "desc": "Build up ECU",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 216.44,
+     "xlsx_row": 409
+    },
+    {
+     "id": "B11-71-02",
+     "no": 2,
+     "desc": "Replace engine",
+     "type": "remove_install",
+     "pdf_page": 22,
+     "pdf_y_center": 237.68,
+     "xlsx_row": 410
+    },
+    {
+     "id": "B11-71-03",
+     "no": 3,
+     "desc": "Inspect cowlings",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 258.92,
+     "xlsx_row": 411
+    },
+    {
+     "id": "B11-71-04",
+     "no": 4,
+     "desc": "Inspect engine mounts",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 280.16,
+     "xlsx_row": 412
+    },
+    {
+     "id": "B11-71-05",
+     "no": 5,
+     "desc": "Inspect fire seals",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 301.4,
+     "xlsx_row": 413
+    },
+    {
+     "id": "B11-71-06",
+     "no": 6,
+     "desc": "Inspect engine air intake",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 322.66,
+     "xlsx_row": 414
+    },
+    {
+     "id": "B11-71-07",
+     "no": 7,
+     "desc": "Assist in dry motoring check",
+     "type": "ground",
+     "pdf_page": 22,
+     "pdf_y_center": 343.9,
+     "xlsx_row": 415
+    },
+    {
+     "id": "B11-71-08",
+     "no": 8,
+     "desc": "Assist in wet motoring check",
+     "type": "ground",
+     "pdf_page": 22,
+     "pdf_y_center": 365.14,
+     "xlsx_row": 416
+    },
+    {
+     "id": "B11-71-09",
+     "no": 9,
+     "desc": "Assist in engine start (manual mode)",
+     "type": "ground",
+     "pdf_page": 22,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 417
+    },
+    {
+     "id": "B11-71-10",
+     "no": 10,
+     "desc": "Troubleshoot",
+     "type": "troubleshoot",
+     "pdf_page": 22,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 418
+    }
+   ]
+  },
+  {
+   "code": "72-00",
+   "name": "Engine Turbine",
+   "order": 38,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-72-01",
+     "no": 1,
+     "desc": "Replace module.",
+     "type": "remove_install",
+     "pdf_page": 22,
+     "pdf_y_center": 439.45,
+     "xlsx_row": 420
+    },
+    {
+     "id": "B11-72-02",
+     "no": 2,
+     "desc": "Replace fan blade.",
+     "type": "remove_install",
+     "pdf_page": 22,
+     "pdf_y_center": 460.69,
+     "xlsx_row": 421
+    },
+    {
+     "id": "B11-72-03",
+     "no": 3,
+     "desc": "Assess blade FOD",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 481.93,
+     "xlsx_row": 422
+    },
+    {
+     "id": "B11-72-04",
+     "no": 4,
+     "desc": "Inspect turbine and combustion chamber (borescope check)",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 503.17,
+     "xlsx_row": 423
+    },
+    {
+     "id": "B11-72-05",
+     "no": 5,
+     "desc": "Inspect compressor section (borescope check)",
+     "type": "inspect",
+     "pdf_page": 22,
+     "pdf_y_center": 524.41,
+     "xlsx_row": 424
+    },
+    {
+     "id": "B11-72-06",
+     "no": 6,
+     "desc": "Carry out engine/compressor wash",
+     "type": "ground",
+     "pdf_page": 23,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 425
+    },
+    {
+     "id": "B11-72-07",
+     "no": 7,
+     "desc": "Engine ground run",
+     "type": "ground",
+     "pdf_page": 23,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 426
+    },
+    {
+     "id": "B11-72-08",
+     "no": 8,
+     "desc": "Assist run test",
+     "type": "ground",
+     "pdf_page": 23,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 427
+    },
+    {
+     "id": "B11-72-09",
+     "no": 9,
+     "desc": "Monitor trend/ gas path analysis",
+     "type": "inspect",
+     "pdf_page": 23,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 428
+    },
+    {
+     "id": "B11-72-10",
+     "no": 10,
+     "desc": "Troubleshoot",
+     "type": "troubleshoot",
+     "pdf_page": 23,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 429
+    }
+   ]
+  },
+  {
+   "code": "73-00",
+   "name": "Fuel and control",
+   "order": 39,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-73-01",
+     "no": 1,
+     "desc": "Replace FCU/ MEC/ HMU",
+     "type": "remove_install",
+     "pdf_page": 23,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 431
+    },
+    {
+     "id": "B11-73-02",
+     "no": 2,
+     "desc": "Replace Engine Electronic Control Unit (FADEC)",
+     "type": "remove_install",
+     "pdf_page": 23,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 432
+    },
+    {
+     "id": "B11-73-03",
+     "no": 3,
+     "desc": "Replace engine fuel pump",
+     "type": "remove_install",
+     "pdf_page": 23,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 433
+    },
+    {
+     "id": "B11-73-04",
+     "no": 4,
+     "desc": "Replace fuel nozzles",
+     "type": "remove_install",
+     "pdf_page": 23,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 434
+    },
+    {
+     "id": "B11-73-05",
+     "no": 5,
+     "desc": "Replace fuel flowmeter",
+     "type": "remove_install",
+     "pdf_page": 23,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 435
+    },
+    {
+     "id": "B11-73-06",
+     "no": 6,
+     "desc": "Clean/replace fuel filters",
+     "type": "ground",
+     "pdf_page": 23,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 436
+    },
+    {
+     "id": "B11-73-07",
+     "no": 7,
+     "desc": "Adjust FCU or MEC",
+     "type": "test_adjust",
+     "pdf_page": 23,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 437
+    },
+    {
+     "id": "B11-73-08",
+     "no": 8,
+     "desc": "Functional test of FADEC",
+     "type": "test_adjust",
+     "pdf_page": 23,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 438
+    },
+    {
+     "id": "B11-73-09",
+     "no": 9,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 23,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 439
+    }
+   ]
+  },
+  {
+   "code": "74-00",
+   "name": "Ignition systems",
+   "order": 40,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-74-01",
+     "no": 1,
+     "desc": "Perform functional test of the ignition system",
+     "type": "test_adjust",
+     "pdf_page": 23,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 441
+    },
+    {
+     "id": "B11-74-02",
+     "no": 2,
+     "desc": "Check glow plugs/ignitors",
+     "type": "inspect",
+     "pdf_page": 23,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 442
+    },
+    {
+     "id": "B11-74-03",
+     "no": 3,
+     "desc": "Check ignition leads",
+     "type": "inspect",
+     "pdf_page": 23,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 443
+    },
+    {
+     "id": "B11-74-04",
+     "no": 4,
+     "desc": "Check ignition unit",
+     "type": "inspect",
+     "pdf_page": 24,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 444
+    },
+    {
+     "id": "B11-74-05",
+     "no": 5,
+     "desc": "Replace ignition unit",
+     "type": "remove_install",
+     "pdf_page": 24,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 445
+    },
+    {
+     "id": "B11-74-06",
+     "no": 6,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 24,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 446
+    }
+   ]
+  },
+  {
+   "code": "75-00",
+   "name": "Air",
+   "order": 41,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-75-01",
+     "no": 1,
+     "desc": "De-activate/re-activate HP turbine active clerance control timer",
+     "type": "repair_mel",
+     "pdf_page": 24,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 448
+    },
+    {
+     "id": "B11-75-02",
+     "no": 2,
+     "desc": "Replace HP turbine active clerance control timer",
+     "type": "remove_install",
+     "pdf_page": 24,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 449
+    },
+    {
+     "id": "B11-75-03",
+     "no": 3,
+     "desc": "Replace HP turbine active clerance control valve",
+     "type": "remove_install",
+     "pdf_page": 24,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 450
+    },
+    {
+     "id": "B11-75-04",
+     "no": 4,
+     "desc": "Replace LP turbine active clerance control valve",
+     "type": "remove_install",
+     "pdf_page": 24,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 451
+    },
+    {
+     "id": "B11-75-05",
+     "no": 5,
+     "desc": "De-activate/re-activate engine anti-ice valve",
+     "type": "repair_mel",
+     "pdf_page": 24,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 452
+    },
+    {
+     "id": "B11-75-06",
+     "no": 6,
+     "desc": "Replace engine anti-ice valve",
+     "type": "remove_install",
+     "pdf_page": 24,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 453
+    },
+    {
+     "id": "B11-75-07",
+     "no": 7,
+     "desc": "Functionally check the engine anti-ice system",
+     "type": "test_adjust",
+     "pdf_page": 24,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 454
+    }
+   ]
+  },
+  {
+   "code": "76-00",
+   "name": "Engine Controls",
+   "order": 42,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-76-01",
+     "no": 1,
+     "desc": "Rig thrust lever",
+     "type": "test_adjust",
+     "pdf_page": 24,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 456
+    },
+    {
+     "id": "B11-76-02",
+     "no": 2,
+     "desc": "Rig RPM control",
+     "type": "test_adjust",
+     "pdf_page": 24,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 457
+    },
+    {
+     "id": "B11-76-03",
+     "no": 3,
+     "desc": "Rig HP cock lever",
+     "type": "test_adjust",
+     "pdf_page": 24,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 458
+    },
+    {
+     "id": "B11-76-04",
+     "no": 4,
+     "desc": "Rig power lever",
+     "type": "test_adjust",
+     "pdf_page": 24,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 459
+    },
+    {
+     "id": "B11-76-05",
+     "no": 5,
+     "desc": "Check controls for correct assemly and locking",
+     "type": "inspect",
+     "pdf_page": 24,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 460
+    },
+    {
+     "id": "B11-76-06",
+     "no": 6,
+     "desc": "Check controls for range and direction of movement",
+     "type": "inspect",
+     "pdf_page": 24,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 461
+    },
+    {
+     "id": "B11-76-07",
+     "no": 7,
+     "desc": "Adjust pedestal micro-switches",
+     "type": "test_adjust",
+     "pdf_page": 24,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 462
+    },
+    {
+     "id": "B11-76-08",
+     "no": 8,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 25,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 463
+    }
+   ]
+  },
+  {
+   "code": "77-00",
+   "name": "Engine Indicating",
+   "order": 43,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-77-01",
+     "no": 1,
+     "desc": "Test/replace engine instrument(s)",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 184.61,
+     "xlsx_row": 465
+    },
+    {
+     "id": "B11-77-02",
+     "no": 2,
+     "desc": "Check instrument calibration",
+     "type": "inspect",
+     "pdf_page": 25,
+     "pdf_y_center": 205.88,
+     "xlsx_row": 466
+    },
+    {
+     "id": "B11-77-03",
+     "no": 3,
+     "desc": "Replace oil temperature bulb",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 227.12,
+     "xlsx_row": 467
+    },
+    {
+     "id": "B11-77-04",
+     "no": 4,
+     "desc": "Replace oil pressure switch",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 248.36,
+     "xlsx_row": 468
+    },
+    {
+     "id": "B11-77-05",
+     "no": 5,
+     "desc": "Replace low oil pressure switch",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 269.6,
+     "xlsx_row": 469
+    },
+    {
+     "id": "B11-77-06",
+     "no": 6,
+     "desc": "Replace thermocouples",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 290.84,
+     "xlsx_row": 470
+    },
+    {
+     "id": "B11-77-07",
+     "no": 7,
+     "desc": "Check EGT limit",
+     "type": "inspect",
+     "pdf_page": 25,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 471
+    },
+    {
+     "id": "B11-77-08",
+     "no": 8,
+     "desc": "Replace speed sensor(s)",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 472
+    },
+    {
+     "id": "B11-77-09",
+     "no": 9,
+     "desc": "Analyse engine vibration",
+     "type": "inspect",
+     "pdf_page": 25,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 473
+    }
+   ]
+  },
+  {
+   "code": "78-00",
+   "name": "Exhaust",
+   "order": 44,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-78-01",
+     "no": 1,
+     "desc": "Replace jet pipe",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 475
+    },
+    {
+     "id": "B11-78-02",
+     "no": 2,
+     "desc": "Change shroud assembly",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 476
+    },
+    {
+     "id": "B11-78-03",
+     "no": 3,
+     "desc": "Replace common nozzle assembly/ exhaust nozzle",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 477
+    },
+    {
+     "id": "B11-78-04",
+     "no": 4,
+     "desc": "Inspect/replace thrust reverser cowling",
+     "type": "inspect",
+     "pdf_page": 25,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 478
+    },
+    {
+     "id": "B11-78-05",
+     "no": 5,
+     "desc": "Replace thrust reverser component(s)",
+     "type": "remove_install",
+     "pdf_page": 25,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 479
+    },
+    {
+     "id": "B11-78-06",
+     "no": 6,
+     "desc": "Deactivate/reactivate thrust reverser",
+     "type": "repair_mel",
+     "pdf_page": 25,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 480
+    },
+    {
+     "id": "B11-78-07",
+     "no": 7,
+     "desc": "Functionally test of the thrust reverser system operation",
+     "type": "test_adjust",
+     "pdf_page": 25,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 481
+    }
+   ]
+  },
+  {
+   "code": "79-00",
+   "name": "Oil",
+   "order": 45,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-79-01",
+     "no": 1,
+     "desc": "Replace/ check filter(s)",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 483
+    },
+    {
+     "id": "B11-79-02",
+     "no": 2,
+     "desc": "Change engine oil",
+     "type": "ground",
+     "pdf_page": 26,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 484
+    },
+    {
+     "id": "B11-79-03",
+     "no": 3,
+     "desc": "Replace oil tank",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 195.32,
+     "xlsx_row": 485
+    },
+    {
+     "id": "B11-79-04",
+     "no": 4,
+     "desc": "Replace oil pump",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 216.56,
+     "xlsx_row": 486
+    },
+    {
+     "id": "B11-79-05",
+     "no": 5,
+     "desc": "Replace oil cooler",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 237.8,
+     "xlsx_row": 487
+    },
+    {
+     "id": "B11-79-06",
+     "no": 6,
+     "desc": "Replace firewall shut off valve",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 259.04,
+     "xlsx_row": 488
+    },
+    {
+     "id": "B11-79-07",
+     "no": 7,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 26,
+     "pdf_y_center": 280.28,
+     "xlsx_row": 489
+    }
+   ]
+  },
+  {
+   "code": "80-00",
+   "name": "Starting",
+   "order": 46,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-80-01",
+     "no": 1,
+     "desc": "Replace starter",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 312.08,
+     "xlsx_row": 491
+    },
+    {
+     "id": "B11-80-02",
+     "no": 2,
+     "desc": "Replace start relay",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 333.34,
+     "xlsx_row": 492
+    },
+    {
+     "id": "B11-80-03",
+     "no": 3,
+     "desc": "Replace start control valve",
+     "type": "remove_install",
+     "pdf_page": 26,
+     "pdf_y_center": 354.58,
+     "xlsx_row": 493
+    },
+    {
+     "id": "B11-80-04",
+     "no": 4,
+     "desc": "Check starter oil",
+     "type": "inspect",
+     "pdf_page": 26,
+     "pdf_y_center": 375.82,
+     "xlsx_row": 494
+    },
+    {
+     "id": "B11-80-05",
+     "no": 5,
+     "desc": "Perform start valve manuel operation",
+     "type": "ground",
+     "pdf_page": 26,
+     "pdf_y_center": 397.06,
+     "xlsx_row": 495
+    },
+    {
+     "id": "B11-80-06",
+     "no": 6,
+     "desc": "Check cranking speed",
+     "type": "inspect",
+     "pdf_page": 26,
+     "pdf_y_center": 418.3,
+     "xlsx_row": 496
+    },
+    {
+     "id": "B11-80-07",
+     "no": 7,
+     "desc": "Manage starter limitation",
+     "type": "test_adjust",
+     "pdf_page": 26,
+     "pdf_y_center": 439.57,
+     "xlsx_row": 497
+    },
+    {
+     "id": "B11-80-08",
+     "no": 8,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 26,
+     "pdf_y_center": 460.81,
+     "xlsx_row": 498
+    }
+   ]
+  },
+  {
+   "code": "82-00",
+   "name": "Engine water injection",
+   "order": 47,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-82-01",
+     "no": 1,
+     "desc": "Check fluid for quality",
+     "type": "inspect",
+     "pdf_page": 26,
+     "pdf_y_center": 492.61,
+     "xlsx_row": 500
+    },
+    {
+     "id": "B11-82-02",
+     "no": 2,
+     "desc": "Trouble shoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 26,
+     "pdf_y_center": 513.85,
+     "xlsx_row": 501
+    }
+   ]
+  },
+  {
+   "code": "83-00",
+   "name": "Accessory gear boxes",
+   "order": 48,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-83-01",
+     "no": 1,
+     "desc": "Inspect magnetic chip detector",
+     "type": "inspect",
+     "pdf_page": 27,
+     "pdf_y_center": 152.81,
+     "xlsx_row": 503
+    },
+    {
+     "id": "B11-83-02",
+     "no": 2,
+     "desc": "Inspect vibration ısolation system",
+     "type": "inspect",
+     "pdf_page": 27,
+     "pdf_y_center": 174.05,
+     "xlsx_row": 504
+    }
+   ]
+  },
+  {
+   "code": "84-00",
+   "name": "Propulsion Augmentation",
+   "order": 49,
+   "section": "Turbine Engines",
+   "tasks": [
+    {
+     "id": "B11-84-01",
+     "no": 1,
+     "desc": "Functionally check the engine propulsion augmentation",
+     "type": "test_adjust",
+     "pdf_page": 27,
+     "pdf_y_center": 205.88,
+     "xlsx_row": 506
+    }
+   ]
+  },
+  {
+   "code": "61-00",
+   "name": "Propeller",
+   "order": 50,
+   "section": null,
+   "tasks": [
+    {
+     "id": "B11-61-01",
+     "no": 1,
+     "desc": "Assemble prop after transportation",
+     "type": "remove_install",
+     "pdf_page": 27,
+     "pdf_y_center": 237.68,
+     "xlsx_row": 508
+    },
+    {
+     "id": "B11-61-02",
+     "no": 2,
+     "desc": "Replace propeller",
+     "type": "remove_install",
+     "pdf_page": 27,
+     "pdf_y_center": 258.92,
+     "xlsx_row": 509
+    },
+    {
+     "id": "B11-61-03",
+     "no": 3,
+     "desc": "Replace governor",
+     "type": "remove_install",
+     "pdf_page": 27,
+     "pdf_y_center": 280.16,
+     "xlsx_row": 510
+    },
+    {
+     "id": "B11-61-04",
+     "no": 4,
+     "desc": "Adjust governor",
+     "type": "test_adjust",
+     "pdf_page": 27,
+     "pdf_y_center": 301.4,
+     "xlsx_row": 511
+    },
+    {
+     "id": "B11-61-05",
+     "no": 5,
+     "desc": "Check operation during ground run",
+     "type": "inspect",
+     "pdf_page": 27,
+     "pdf_y_center": 322.66,
+     "xlsx_row": 512
+    },
+    {
+     "id": "B11-61-06",
+     "no": 6,
+     "desc": "Check track",
+     "type": "inspect",
+     "pdf_page": 27,
+     "pdf_y_center": 343.9,
+     "xlsx_row": 513
+    },
+    {
+     "id": "B11-61-07",
+     "no": 7,
+     "desc": "Check setting of micro switches",
+     "type": "inspect",
+     "pdf_page": 27,
+     "pdf_y_center": 365.14,
+     "xlsx_row": 514
+    },
+    {
+     "id": "B11-61-08",
+     "no": 8,
+     "desc": "Assess the blade damage i.a.w. AMM",
+     "type": "repair_mel",
+     "pdf_page": 27,
+     "pdf_y_center": 386.38,
+     "xlsx_row": 515
+    },
+    {
+     "id": "B11-61-09",
+     "no": 9,
+     "desc": "Balance prop dynamically",
+     "type": "test_adjust",
+     "pdf_page": 27,
+     "pdf_y_center": 407.62,
+     "xlsx_row": 516
+    },
+    {
+     "id": "B11-61-10",
+     "no": 10,
+     "desc": "Test propeller de-icing system",
+     "type": "test_adjust",
+     "pdf_page": 27,
+     "pdf_y_center": 428.86,
+     "xlsx_row": 517
+    },
+    {
+     "id": "B11-61-11",
+     "no": 11,
+     "desc": "Remove/install spinner",
+     "type": "remove_install",
+     "pdf_page": 27,
+     "pdf_y_center": 450.13,
+     "xlsx_row": 518
+    },
+    {
+     "id": "B11-61-12",
+     "no": 12,
+     "desc": "Troubleshoot faulty system",
+     "type": "troubleshoot",
+     "pdf_page": 27,
+     "pdf_y_center": 471.37,
+     "xlsx_row": 519
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+workflows:
+  ios-appstore-release:
+    name: STAMP iOS App Store & TestFlight Release
+    max_build_duration: 60
+    instance_type: mac_mini_m2
+
+    # Codemagic.io -> Teams / Personal settings -> Integrations -> App Store Connect
+    # altindaki entegrasyon adiniz farkliysa asagidaki "codemagic" adini guncelleyin.
+    integrations:
+      app_store_connect: codemagic
+
+    environment:
+      ios_signing:
+        distribution_type: app_store
+        bundle_identifier: app.stamplogbook
+      vars:
+        BUNDLE_ID: "app.stamplogbook"
+        XCODE_WORKSPACE: "ios/Runner.xcworkspace"
+        XCODE_SCHEME: "Runner"
+        APP_BUILD_NAME: "1.3.0"
+      flutter: stable # Dart ^3.13.5 / Flutter 3.47.7+
+      xcode: latest
+
+    triggering:
+      events:
+        - push
+        - tag
+      branch_patterns:
+        - pattern: main
+          include: true
+          source: true
+
+    scripts:
+      - name: Enable SwiftPM and install Flutter dependencies
+        script: |
+          flutter --version
+          flutter config --enable-swift-package-manager
+          flutter pub get
+
+      - name: Run static analysis and Flutter test suite
+        script: |
+          dart analyze
+          flutter test --no-pub
+
+      - name: Set up code signing profiles on Xcode project
+        script: |
+          xcode-project use-profiles
+
+      - name: Compute next iOS build number
+        script: |
+          if [ -n "${APP_STORE_APPLE_ID:-}" ]; then
+            LATEST_TF=$(app-store-connect get-latest-testflight-build-number "$APP_STORE_APPLE_ID" || echo 0)
+          else
+            LATEST_TF=0
+          fi
+          if [ -z "$LATEST_TF" ] || [ "$LATEST_TF" -lt 4 ]; then
+            NEW_BUILD_NUMBER=$((4 + ${PROJECT_BUILD_NUMBER:-1}))
+          else
+            NEW_BUILD_NUMBER=$(($LATEST_TF + 1))
+          fi
+          echo "NEW_BUILD_NUMBER=$NEW_BUILD_NUMBER" >> $CM_ENV
+          echo "Building iOS $APP_BUILD_NAME ($NEW_BUILD_NUMBER) for $BUNDLE_ID"
+
+      - name: Build signed IPA for App Store Connect
+        script: |
+          flutter build ipa --release \
+            --no-pub \
+            --build-name="$APP_BUILD_NAME" \
+            --build-number="$NEW_BUILD_NUMBER" \
+            --export-options-plist=/Users/builder/export_options.plist
+
+    artifacts:
+      - build/ios/ipa/*.ipa
+      - build/ios/archive/Runner.xcarchive/dSYMs/*.dSYM
+      - /tmp/xcodebuild_logs/*.log
+      - flutter_drive.log
+
+    publishing:
+      app_store_connect:
+        auth: integration
+        # TestFlight'a otomatik gonderir; ekran goruntulerini ve yas/gizlilik
+        # beyanlarini kontrol ettikten sonra App Store'da "Incelemeye Gonder" diyebilirsiniz.
+        submit_to_testflight: true
+        submit_to_app_store: false

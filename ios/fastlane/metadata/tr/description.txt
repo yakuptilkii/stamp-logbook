@@ -1,0 +1,30 @@
+STAMP - LOGBOOK TRACKER, B1 ve B2 uçak bakım teknisyenleri ile aday teknisyenler için özel olarak geliştirilmiş, %100 çevrimdışı çalışan dijital pratik bakım defteri, kişisel arıza hafızası ve kariyer deneyim takip uygulamasıdır.
+
+Apronda, hangarda veya hat bakım istasyonunda internet bağlantısına ihtiyaç duymadan uçak bakım kayıtlarınızı 30 saniyenin altında tamamlayın, başvuru öncesi eksiksiz denetleyin ve iPhone veya iPad üzerinden tek dokunuşla dışa aktarın.
+
+ÖNE ÇIKAN MODÜLLER VE ÖZELLİKLER
+
+1. LOGBOOK — PRATİK BAKIM DEFTERİ (B1.1 / B1.2 / B2)
+• 46 ATA Chapter ve 441 Katalog İşi: Part-66 B1 ve B2 temel eğitim/pratik katalog yapısına tam uyumlu görev ağacı ve Ek İşler desteği.
+• 30 Saniyede Hızlı Saha Kaydı: Uçak tescili, uçak tipi, istasyon ve onaylayıcı için Kayıtlı Hızlı Seçim chip'leri, Türkçe karakter duyarsız arama ve benzer iş uyarısı.
+• AI İş Kartı ve Çoklu ATL Okuyucu: Kamera veya galeriden yüklenen teknik log (ATL) ya da iş kartı görselinden tescil, tip, ATA, tarih ve açıklamayı otomatik ayrıştırır; NIL maddeleri eleyerek çoklu madde seçimi sunar.
+• Başvuru Öncesi Defter Denetçisi (Pre-Audit): Eğitim tarih aralığı dışı kayıtları, aynı gün farklı istasyon (ör. IST/SAW) çakışmalarını, mükerrer referans numaralarını ve kapak/zorunlu alan eksiklerini çevrimdışı denetler.
+• Çift Modlu Resmi Excel (.xlsx) Çıktısı: Kapak ve Ek İşler dahil tam defter veya 17 sütunlu tamamlanan işler çıktısı.
+
+2. FOLLOW-UP — UÇAK HAFIZASI VE SAHA NOTLARI
+• Uçak Hafızası (Tail Memory): Kuyruk tesciline (ör. TC-JNA) dokunarak o uçağa ait geçmiş tüm arıza belirtilerini, uygulanan çözümleri ve hızlı saha notlarını kronolojik akışta inceleyin.
+• 3 Alanlı Hızlı Not ve Detaylı Arıza Kartı: Vardiya ortasında saniyeler içinde not alın; FIM kodu, parça numarası (P/N), kanıt fotoğrafı ve Açık / Takipte / Çözüldü durumuyla takip edin.
+• Anlık Akıllı Arama ve 5 Gruplama Modu: 1.000+ not içinde Türkçe karakter ve tire/boşluk duyarsız arama; ATA, Uçak Tipi, Durum, Tarih veya Etikete göre gruplama.
+• Vardiya Takip Hatırlatıcıları ve Gizlilik Modu: Yerel iOS bildirimleri ("3 Gün Ertele" destekli) ve PDF/Excel raporlarda uçak tescillerini tek dokunuşla gizleme seçeneği.
+
+3. EXPERIENCE — KARİYER DENEYİM DEFTERİ VE KARNE
+• Otomatik Köprü ve Akıllı Excel İçe Aktarma: Logbook kayıtlarınız tekrarsız olarak Experience arşivine aktarılır; eski Excel defterleriniz çok katmanlı tarih ayrıştırıcı ve otomatik katalog eşleştirme ile saniyeler içinde içeri alınır.
+• Tek Sayfalık A4 Deneyim Karnesi (PDF / PNG): İş başvuruları ve mülakatlar için toplam görev, filo dağılımı ve en yoğun çalışılan ilk 5 ATA grafiğini içeren, iş emri referansı ve onaylayıcı isimlerini gizleyen gizlilik korumalı A4 kariyer özeti.
+
+GİZLİLİK VE CİHAZ İÇİ VERİ GÜVENLİĞİ
+• Bulut veya Üyelik Zorunluluğu Yok: Tüm bakım kayıtlarınız, notlarınız ve otomatik sıkıştırılan (< 600 KB) kanıt fotoğraflarınız yalnızca kendi cihazınızdaki yerel veritabanında saklanır.
+• Tam .ZIP Yedekleme: Veritabanınızı ve fotoğraflarınızı iOS Dosyalar / AirDrop üzerinden tek bir .zip paketiyle istediğiniz an yedekleyip geri yükleyebilirsiniz.
+
+Destek: destek@stamplogbook.app
+Web: https://stamplogbook.app
+Gizlilik ve KVKK: https://stamplogbook.app/gizlilik

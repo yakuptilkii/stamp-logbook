@@ -1,0 +1,49 @@
+default_platform(:android)
+
+platform :android do
+  desc "Yalnızca mağaza metinlerini ve görsellerini (TR + EN) Google Play Console'a yükler"
+  lane :upload_metadata do
+    upload_to_play_store(
+      skip_upload_aab: true,
+      skip_upload_apk: true,
+      skip_upload_metadata: false,
+      skip_upload_images: false,
+      skip_upload_screenshots: false,
+      sync_image_upload: true
+    )
+  end
+
+  desc "İmzalı AAB paketini, sürüm notlarını, TR/EN metinleri ve görselleri Dahili Test (Internal) kanalına yükler"
+  lane :internal do
+    upload_to_play_store(
+      track: "internal",
+      aab: "../build/app/outputs/bundle/release/app-release.aab",
+      skip_upload_metadata: false,
+      skip_upload_images: false,
+      skip_upload_screenshots: false,
+      sync_image_upload: true
+    )
+  end
+
+  desc "İmzalı AAB paketini Kapalı Test (Alpha) kanalına yükler"
+  lane :closed_test do
+    upload_to_play_store(
+      track: "alpha",
+      aab: "../build/app/outputs/bundle/release/app-release.aab",
+      skip_upload_metadata: false,
+      skip_upload_images: false,
+      skip_upload_screenshots: false
+    )
+  end
+
+  desc "İmzalı AAB paketini Üretim (Production) kanalına yükler"
+  lane :production do
+    upload_to_play_store(
+      track: "production",
+      aab: "../build/app/outputs/bundle/release/app-release.aab",
+      skip_upload_metadata: false,
+      skip_upload_images: false,
+      skip_upload_screenshots: false
+    )
+  end
+end
