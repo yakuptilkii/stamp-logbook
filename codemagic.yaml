@@ -42,10 +42,17 @@ workflows:
       - name: Initialize keychain and fetch/create App Store signing files
         script: |
           keychain initialize
+          if [ -n "${CERTIFICATE_PRIVATE_KEY:-}" ]; then
+            printf '%s\n' "$CERTIFICATE_PRIVATE_KEY" > /tmp/cert_private_key
+          else
+            openssl genrsa -out /tmp/cert_private_key 2048
+          fi
           app-store-connect fetch-signing-files "$BUNDLE_ID" \
             --type IOS_APP_STORE \
-            --create
+            --create \
+            --certificate-key=@file:/tmp/cert_private_key
           keychain add-certificates
+          security find-identity -v -p codesigning
           xcode-project use-profiles
 
       - name: Compute next iOS build number
