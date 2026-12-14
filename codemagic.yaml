@@ -7,7 +7,7 @@ workflows:
     # Codemagic.io -> Teams / Personal settings -> Integrations -> App Store Connect
     # altindaki entegrasyon adiniz farkliysa asagidaki "codemagic" adini guncelleyin.
     integrations:
-      app_store_connect: codemagic
+      app_store_connect: SLOT ASC
 
     environment:
       ios_signing:
